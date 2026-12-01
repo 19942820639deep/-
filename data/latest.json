@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-02T03:05:22+08:00",
+  "generated_at": "2026-12-02T04:50:26+08:00",
   "trade_date": "2026-12-01",
   "is_trading_day": false,
   "valid_for_tail_selection": false,
@@ -13,7 +13,7 @@
   "validation": {
     "current_trade_day": false,
     "latest_trade_time": "2026-12-01T16:15:00+08:00",
-    "freshness_seconds": 39022.4,
+    "freshness_seconds": 45326.1,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -4725,7 +4725,7 @@
       "pct_60d": -4.2,
       "prev_close": 20.09,
       "open": 19.83,
-      "trade_time": "2026-12-01T16:14:24+08:00",
+      "trade_time": "2026-12-01T16:15:00+08:00",
       "high": 24.01,
       "low": 19.71
     },
@@ -4968,7 +4968,7 @@
       "pct_60d": -4.7,
       "prev_close": 12.2,
       "open": 11.83,
-      "trade_time": "2026-12-01T16:14:30+08:00",
+      "trade_time": "2026-12-01T16:15:00+08:00",
       "high": 12.4,
       "low": 11.3
     },
@@ -5157,7 +5157,7 @@
       "pct_60d": 11.13,
       "prev_close": 10.91,
       "open": 10.48,
-      "trade_time": "2026-12-01T16:14:30+08:00",
+      "trade_time": "2026-12-01T16:15:00+08:00",
       "high": 10.87,
       "low": 10.22
     },
@@ -5562,7 +5562,7 @@
       "pct_60d": -25.19,
       "prev_close": 46.92,
       "open": 49.41,
-      "trade_time": "2026-12-01T16:14:54+08:00",
+      "trade_time": "2026-12-01T16:15:00+08:00",
       "high": 52.02,
       "low": 47.47
     },
@@ -5805,7 +5805,7 @@
       "pct_60d": -5.17,
       "prev_close": 7.18,
       "open": 7.27,
-      "trade_time": "2026-12-01T16:15:00+08:00",
+      "trade_time": "2026-12-01T16:14:12+08:00",
       "high": 8.62,
       "low": 7.26
     },
@@ -11473,29 +11473,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1796151909662,
-      1796151910215,
-      1796151910000,
-      1796151911000,
-      1796151912000,
-      1796151912000,
-      1796151913000,
-      1796151914000,
-      1796151914000,
-      1796151915000,
-      1796151916000,
-      1796151916768,
-      1796151917270,
-      1796151917753,
-      1796151918270,
-      1796151918747,
-      1796151919266,
-      1796151919767,
-      1796151920241,
-      1796151920752,
-      1796151921259,
-      1796151921783,
-      1796151922302
+      1796158208824,
+      1796158209539,
+      1796158210000,
+      1796158211000,
+      1796158212000,
+      1796158213000,
+      1796158213000,
+      1796158214000,
+      1796158215000,
+      1796158216000,
+      1796158217000,
+      1796158218485,
+      1796158219161,
+      1796158219871,
+      1796158220512,
+      1796158221184,
+      1796158221869,
+      1796158222576,
+      1796158223236,
+      1796158223922,
+      1796158224574,
+      1796158225268,
+      1796158225918
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -12658,35 +12658,35 @@
     },
     "status": "success",
     "data_timestamps_ms": [
-      1796151895244,
-      1796151888412,
-      1796151895157
+      1796158179921,
+      1796158181654,
+      1796158204237
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-02T03:04:57+08:00",
+      "fetched_at": "2026-12-02T04:49:54+08:00",
       "reported_total": 5581,
       "rows": 5581,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-02T03:05:06+08:00",
+      "fetched_at": "2026-12-02T04:50:04+08:00",
       "requested": 5588,
       "matches": 5588,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-02T03:05:07+08:00",
+      "fetched_at": "2026-12-02T04:50:05+08:00",
       "requested": 135,
       "matches": 135,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-02T03:05:08+08:00",
+      "fetched_at": "2026-12-02T04:50:07+08:00",
       "requested": 135,
       "matches": 135,
       "calls": 2,
@@ -12699,8 +12699,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1796151909000,
-        1796151909000
+        1796158206000,
+        1796158206000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -12743,11 +12743,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-02T03:05:22+08:00",
+    "completed_at": "2026-12-02T04:50:26+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "46722162812",
+    "run_id": "46742051737",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/46722162812"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/46742051737"
   }
 }

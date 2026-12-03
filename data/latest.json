@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-03T07:14:04+08:00",
+  "generated_at": "2026-12-03T08:18:25+08:00",
   "trade_date": "2026-12-02",
   "is_trading_day": false,
   "valid_for_tail_selection": false,
@@ -13,7 +13,7 @@
   "validation": {
     "current_trade_day": false,
     "latest_trade_time": "2026-12-02T16:15:00+08:00",
-    "freshness_seconds": 53945.0,
+    "freshness_seconds": 57805.3,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -33,7 +33,7 @@
     "midday_secondary_time_pass": false,
     "average_stock_price_880003_direct_verified": false,
     "average_stock_price_proxy_pass": true,
-    "kospi_quote_time": "2026-12-03T07:14:05+08:00",
+    "kospi_quote_time": "2026-12-03T08:18:25+08:00",
     "kospi_fresh_pass": true,
     "kospi_midday_1130_aligned": false,
     "midday_price_cross_pass": true,
@@ -187,13 +187,13 @@
     "KOSPI": {
       "symbol": "KOSPI",
       "name": "韩国综合指数",
-      "last": 5348.86,
-      "pct": 0.0,
-      "change": 0.0,
+      "last": 5380.53,
+      "pct": 0.59,
+      "change": 31.67,
       "prev_close": 5348.86,
-      "trade_time": "2026-12-03T07:14:05+08:00",
+      "trade_time": "2026-12-03T08:18:25+08:00",
       "source": "NAVER Finance public quote",
-      "market_status": "PREOPEN"
+      "market_status": "OPEN"
     }
   },
   "focus_quotes": [
@@ -1066,7 +1066,7 @@
       "pct_60d": -23.01,
       "prev_close": 90.24,
       "open": 91.93,
-      "trade_time": "2026-12-02T16:14:39+08:00",
+      "trade_time": "2026-12-02T16:15:00+08:00",
       "high": 95.5,
       "low": 91.33,
       "secondary_last": 92.94,
@@ -4887,7 +4887,7 @@
       "pct_60d": -11.31,
       "prev_close": 93.9,
       "open": 96.86,
-      "trade_time": "2026-12-02T15:33:31+08:00",
+      "trade_time": "2026-12-02T15:33:40+08:00",
       "high": 108.0,
       "low": 96.83
     },
@@ -5373,7 +5373,7 @@
       "pct_60d": 14.42,
       "prev_close": 24.2,
       "open": 25.29,
-      "trade_time": "2026-12-02T15:33:31+08:00",
+      "trade_time": "2026-12-02T15:33:40+08:00",
       "high": 27.84,
       "low": 25.05
     },
@@ -6145,7 +6145,7 @@
         "pct_60d": -23.01,
         "prev_close": 90.24,
         "open": 91.93,
-        "trade_time": "2026-12-02T16:14:39+08:00",
+        "trade_time": "2026-12-02T16:15:00+08:00",
         "high": 95.5,
         "low": 91.33,
         "secondary_last": 92.94,
@@ -8740,7 +8740,7 @@
         "pct_60d": -11.31,
         "prev_close": 93.9,
         "open": 96.86,
-        "trade_time": "2026-12-02T15:33:31+08:00",
+        "trade_time": "2026-12-02T15:33:40+08:00",
         "high": 108.0,
         "low": 96.83
       },
@@ -8794,7 +8794,7 @@
         "pct_60d": 14.42,
         "prev_close": 24.2,
         "open": 25.29,
-        "trade_time": "2026-12-02T15:33:31+08:00",
+        "trade_time": "2026-12-02T15:33:40+08:00",
         "high": 27.84,
         "low": 25.05
       },
@@ -12755,29 +12755,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1796253227588,
-      1796253228282,
-      1796253229000,
-      1796253230000,
-      1796253230000,
-      1796253231000,
-      1796253232000,
-      1796253233000,
-      1796253234000,
-      1796253235000,
-      1796253236000,
-      1796253237263,
-      1796253237934,
-      1796253238641,
-      1796253239317,
-      1796253240010,
-      1796253240694,
-      1796253241386,
-      1796253242052,
-      1796253242754,
-      1796253243416,
-      1796253244148,
-      1796253244832
+      1796257088241,
+      1796257088897,
+      1796257089000,
+      1796257090000,
+      1796257091000,
+      1796257092000,
+      1796257093000,
+      1796257094000,
+      1796257095000,
+      1796257096000,
+      1796257096000,
+      1796257097796,
+      1796257098504,
+      1796257099092,
+      1796257099775,
+      1796257100500,
+      1796257101253,
+      1796257101910,
+      1796257102529,
+      1796257103123,
+      1796257103747,
+      1796257104545,
+      1796257105160
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -14196,35 +14196,35 @@
     },
     "status": "success",
     "data_timestamps_ms": [
-      1796253220219,
-      1796253206214,
-      1796253213169
+      1796257058422,
+      1796257078007,
+      1796257075965
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-03T07:13:32+08:00",
+      "fetched_at": "2026-12-03T08:17:51+08:00",
       "reported_total": 5582,
       "rows": 5582,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-03T07:13:42+08:00",
+      "fetched_at": "2026-12-03T08:18:02+08:00",
       "requested": 5589,
       "matches": 5589,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-03T07:13:43+08:00",
+      "fetched_at": "2026-12-03T08:18:04+08:00",
       "requested": 136,
       "matches": 136,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-03T07:13:46+08:00",
+      "fetched_at": "2026-12-03T08:18:07+08:00",
       "requested": 136,
       "matches": 136,
       "calls": 2,
@@ -14237,8 +14237,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1796253226000,
-        1796253226000
+        1796257087000,
+        1796257087000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -14281,11 +14281,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-03T07:14:05+08:00",
+    "completed_at": "2026-12-03T08:18:26+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "46992567530",
+    "run_id": "47002047095",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/46992567530"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/47002047095"
   }
 }

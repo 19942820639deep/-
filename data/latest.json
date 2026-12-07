@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-08T00:51:00+08:00",
+  "generated_at": "2026-12-08T03:04:29+08:00",
   "trade_date": "2026-12-07",
   "is_trading_day": false,
   "valid_for_tail_selection": false,
@@ -13,7 +13,7 @@
   "validation": {
     "current_trade_day": false,
     "latest_trade_time": "2026-12-07T16:15:00+08:00",
-    "freshness_seconds": 30960.1,
+    "freshness_seconds": 38969.4,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -5346,7 +5346,7 @@
       "pct_60d": 45.11,
       "prev_close": 44.98,
       "open": 44.09,
-      "trade_time": "2026-12-07T15:33:31+08:00",
+      "trade_time": "2026-12-07T15:33:40+08:00",
       "high": 46.4,
       "low": 40.88
     },
@@ -8644,7 +8644,7 @@
         "pct_60d": 45.11,
         "prev_close": 44.98,
         "open": 44.09,
-        "trade_time": "2026-12-07T15:33:31+08:00",
+        "trade_time": "2026-12-07T15:33:40+08:00",
         "high": 46.4,
         "low": 40.88
       }
@@ -11900,29 +11900,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1796662243152,
-      1796662243954,
-      1796662244000,
-      1796662245000,
-      1796662246000,
-      1796662247000,
-      1796662248000,
-      1796662249000,
-      1796662250000,
-      1796662251000,
-      1796662251000,
-      1796662252703,
-      1796662253370,
-      1796662254053,
-      1796662254651,
-      1796662255357,
-      1796662256001,
-      1796662256629,
-      1796662257218,
-      1796662257831,
-      1796662258437,
-      1796662259132,
-      1796662259982
+      1796670251385,
+      1796670252108,
+      1796670253000,
+      1796670253000,
+      1796670254000,
+      1796670255000,
+      1796670256000,
+      1796670257000,
+      1796670258000,
+      1796670259000,
+      1796670260000,
+      1796670261291,
+      1796670261995,
+      1796670262709,
+      1796670263393,
+      1796670264074,
+      1796670264755,
+      1796670265475,
+      1796670266167,
+      1796670266909,
+      1796670267687,
+      1796670268394,
+      1796670269278
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -12797,35 +12797,35 @@
     },
     "status": "success",
     "data_timestamps_ms": [
-      1796662232906,
-      1796662243421,
-      1796662243481
+      1796670244843,
+      1796670234345,
+      1796670244730
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-08T00:50:21+08:00",
+      "fetched_at": "2026-12-08T03:03:52+08:00",
       "reported_total": 5582,
       "rows": 5582,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-08T00:50:37+08:00",
+      "fetched_at": "2026-12-08T03:04:05+08:00",
       "requested": 5589,
       "matches": 5589,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-08T00:50:39+08:00",
+      "fetched_at": "2026-12-08T03:04:06+08:00",
       "requested": 136,
       "matches": 136,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-08T00:50:42+08:00",
+      "fetched_at": "2026-12-08T03:04:10+08:00",
       "requested": 136,
       "matches": 136,
       "calls": 2,
@@ -12838,8 +12838,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1796662242000,
-        1796662242000
+        1796670249000,
+        1796670249000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -12882,11 +12882,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-08T00:51:00+08:00",
+    "completed_at": "2026-12-08T03:04:30+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "47871264694",
+    "run_id": "47897909325",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/47871264694"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/47897909325"
   }
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-07T22:42:40+08:00",
+  "generated_at": "2026-12-08T00:51:00+08:00",
   "trade_date": "2026-12-07",
-  "is_trading_day": true,
+  "is_trading_day": false,
   "valid_for_tail_selection": false,
   "validity_profiles": {
     "live_intraday": false,
@@ -11,9 +11,9 @@
     "core_market_data": true
   },
   "validation": {
-    "current_trade_day": true,
+    "current_trade_day": false,
     "latest_trade_time": "2026-12-07T16:15:00+08:00",
-    "freshness_seconds": 23260.8,
+    "freshness_seconds": 30960.1,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -11900,29 +11900,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1796654541356,
-      1796654542161,
-      1796654543000,
-      1796654544000,
-      1796654545000,
-      1796654546000,
-      1796654547000,
-      1796654548000,
-      1796654549000,
-      1796654550000,
-      1796654551000,
-      1796654552076,
-      1796654552836,
-      1796654553560,
-      1796654554326,
-      1796654555085,
-      1796654555835,
-      1796654556561,
-      1796654557319,
-      1796654558063,
-      1796654558862,
-      1796654559633,
-      1796654560636
+      1796662243152,
+      1796662243954,
+      1796662244000,
+      1796662245000,
+      1796662246000,
+      1796662247000,
+      1796662248000,
+      1796662249000,
+      1796662250000,
+      1796662251000,
+      1796662251000,
+      1796662252703,
+      1796662253370,
+      1796662254053,
+      1796662254651,
+      1796662255357,
+      1796662256001,
+      1796662256629,
+      1796662257218,
+      1796662257831,
+      1796662258437,
+      1796662259132,
+      1796662259982
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -11951,7 +11951,7 @@
           "continue_day_cnt": 1,
           "seal_money": 49799790,
           "max_seal_money": 77049650.22,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "603040.SH",
@@ -11999,7 +11999,7 @@
           "continue_day_cnt": 1,
           "seal_money": 32281806,
           "max_seal_money": 399102756.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "603983.SH",
@@ -12031,7 +12031,7 @@
           "continue_day_cnt": 1,
           "seal_money": 80056919,
           "max_seal_money": 615887177.22,
-          "open_times": 4
+          "open_times": null
         },
         {
           "thscode": "003010.SZ",
@@ -12063,7 +12063,7 @@
           "continue_day_cnt": 3,
           "seal_money": 284599670,
           "max_seal_money": 311269580.0,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "603737.SH",
@@ -12095,7 +12095,7 @@
           "continue_day_cnt": 1,
           "seal_money": 2885214,
           "max_seal_money": 119882237.0,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "601579.SH",
@@ -12191,7 +12191,7 @@
           "continue_day_cnt": 1,
           "seal_money": 29088365,
           "max_seal_money": 290824996.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "603919.SH",
@@ -12207,7 +12207,7 @@
           "continue_day_cnt": 2,
           "seal_money": 33603585,
           "max_seal_money": 93604183.64,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "002268.SZ",
@@ -12223,7 +12223,7 @@
           "continue_day_cnt": 3,
           "seal_money": 57631579,
           "max_seal_money": 441301758.6,
-          "open_times": 4
+          "open_times": null
         },
         {
           "thscode": "002868.SZ",
@@ -12239,7 +12239,7 @@
           "continue_day_cnt": 1,
           "seal_money": 4901428,
           "max_seal_money": 157787162.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "603112.SH",
@@ -12255,7 +12255,7 @@
           "continue_day_cnt": 1,
           "seal_money": 62124628,
           "max_seal_money": 214367248.0,
-          "open_times": 4
+          "open_times": null
         },
         {
           "thscode": "002173.SZ",
@@ -12271,7 +12271,7 @@
           "continue_day_cnt": 1,
           "seal_money": 9706575,
           "max_seal_money": 787517061.75,
-          "open_times": 7
+          "open_times": null
         },
         {
           "thscode": "000786.SZ",
@@ -12287,7 +12287,7 @@
           "continue_day_cnt": 1,
           "seal_money": 38144674,
           "max_seal_money": 159137384.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "603118.SH",
@@ -12303,7 +12303,7 @@
           "continue_day_cnt": 1,
           "seal_money": 109534177,
           "max_seal_money": 991582735.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "603038.SH",
@@ -12415,7 +12415,7 @@
           "continue_day_cnt": 1,
           "seal_money": 7523460,
           "max_seal_money": 314195448.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "603708.SH",
@@ -12447,7 +12447,7 @@
           "continue_day_cnt": 1,
           "seal_money": 42668611,
           "max_seal_money": 73386054.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "603610.SH",
@@ -12463,7 +12463,7 @@
           "continue_day_cnt": 1,
           "seal_money": 55244801,
           "max_seal_money": 132771207.0,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "600983.SH",
@@ -12479,7 +12479,7 @@
           "continue_day_cnt": 1,
           "seal_money": 18015854,
           "max_seal_money": 61303808.0,
-          "open_times": 6
+          "open_times": null
         },
         {
           "thscode": "002372.SZ",
@@ -12495,7 +12495,7 @@
           "continue_day_cnt": 1,
           "seal_money": 37350562,
           "max_seal_money": 116281950.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "600059.SH",
@@ -12511,7 +12511,7 @@
           "continue_day_cnt": 1,
           "seal_money": 14283933,
           "max_seal_money": 166783104.0,
-          "open_times": 4
+          "open_times": null
         },
         {
           "thscode": "002713.SZ",
@@ -12543,7 +12543,7 @@
           "continue_day_cnt": 1,
           "seal_money": 6472384,
           "max_seal_money": 7806016.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "600053.SH",
@@ -12559,7 +12559,7 @@
           "continue_day_cnt": 1,
           "seal_money": 5399490,
           "max_seal_money": 9984942.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "000721.SZ",
@@ -12591,7 +12591,7 @@
           "continue_day_cnt": 1,
           "seal_money": 32462606,
           "max_seal_money": 484034001.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "002195.SZ",
@@ -12623,7 +12623,7 @@
           "continue_day_cnt": 1,
           "seal_money": 2199393,
           "max_seal_money": 102769317.0,
-          "open_times": 5
+          "open_times": null
         },
         {
           "thscode": "000521.SZ",
@@ -12639,7 +12639,7 @@
           "continue_day_cnt": 2,
           "seal_money": 63734472,
           "max_seal_money": 140267064.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "000890.SZ",
@@ -12703,7 +12703,7 @@
           "continue_day_cnt": 1,
           "seal_money": 55914186,
           "max_seal_money": 239877256.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "000711.SZ",
@@ -12735,7 +12735,7 @@
           "continue_day_cnt": 4,
           "seal_money": 77167326,
           "max_seal_money": 344655458.62,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "600280.SH",
@@ -12767,7 +12767,7 @@
           "continue_day_cnt": 1,
           "seal_money": 50969915,
           "max_seal_money": 409249304.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "002076.SZ",
@@ -12788,782 +12788,44 @@
       ]
     },
     "limit_down": {
-      "total": 46,
-      "item": [
-        {
-          "thscode": "000892.SZ",
-          "ticker": "000892",
-          "name": "ST欢瑞",
-          "last_price": 2.73,
-          "price_change_ratio_pct": -9.901,
-          "first_limit_time": "13:43",
-          "last_limit_time": "15:00",
-          "turnover_ratio_pct": 10.2164
-        },
-        {
-          "thscode": "688059.SH",
-          "ticker": "688059",
-          "name": "华锐精密",
-          "last_price": 72.44,
-          "price_change_ratio_pct": -20.0,
-          "first_limit_time": "13:34",
-          "last_limit_time": "15:00",
-          "turnover_ratio_pct": 6.9069
-        },
-        {
-          "thscode": "002983.SZ",
-          "ticker": "002983",
-          "name": "芯瑞达",
-          "last_price": 23.04,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "14:56",
-          "last_limit_time": "14:56",
-          "turnover_ratio_pct": 5.6139
-        },
-        {
-          "thscode": "600227.SH",
-          "ticker": "600227",
-          "name": "赤天化",
-          "last_price": 2.99,
-          "price_change_ratio_pct": -9.9398,
-          "first_limit_time": "14:56",
-          "last_limit_time": "14:56",
-          "turnover_ratio_pct": 11.2125
-        },
-        {
-          "thscode": "000698.SZ",
-          "ticker": "000698",
-          "name": "沈阳化工",
-          "last_price": 3.42,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "09:47",
-          "last_limit_time": "14:55",
-          "turnover_ratio_pct": 8.16
-        },
-        {
-          "thscode": "603366.SH",
-          "ticker": "603366",
-          "name": "日出东方",
-          "last_price": 8.37,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "14:54",
-          "last_limit_time": "14:54",
-          "turnover_ratio_pct": 11.0491
-        },
-        {
-          "thscode": "000826.SZ",
-          "ticker": "000826",
-          "name": "*ST启环",
-          "last_price": 0.66,
-          "price_change_ratio_pct": -9.589,
-          "first_limit_time": "14:51",
-          "last_limit_time": "14:51",
-          "turnover_ratio_pct": 10.4036
-        },
-        {
-          "thscode": "002222.SZ",
-          "ticker": "002222",
-          "name": "福晶科技",
-          "last_price": 51.8,
-          "price_change_ratio_pct": -9.9913,
-          "first_limit_time": "13:47",
-          "last_limit_time": "14:51",
-          "turnover_ratio_pct": 7.6389
-        },
-        {
-          "thscode": "003002.SZ",
-          "ticker": "003002",
-          "name": "壶化股份",
-          "last_price": 11.38,
-          "price_change_ratio_pct": -9.9684,
-          "first_limit_time": "14:26",
-          "last_limit_time": "14:49",
-          "turnover_ratio_pct": 6.0043
-        },
-        {
-          "thscode": "000716.SZ",
-          "ticker": "000716",
-          "name": "黑芝麻",
-          "last_price": 5.48,
-          "price_change_ratio_pct": -10.0164,
-          "first_limit_time": "14:03",
-          "last_limit_time": "14:44",
-          "turnover_ratio_pct": 22.4115
-        },
-        {
-          "thscode": "000530.SZ",
-          "ticker": "000530",
-          "name": "冰山冷热",
-          "last_price": 11.62,
-          "price_change_ratio_pct": -9.9923,
-          "first_limit_time": "10:11",
-          "last_limit_time": "14:40",
-          "turnover_ratio_pct": 28.243
-        },
-        {
-          "thscode": "600316.SH",
-          "ticker": "600316",
-          "name": "洪都航空",
-          "last_price": 25.79,
-          "price_change_ratio_pct": -9.9825,
-          "first_limit_time": "14:25",
-          "last_limit_time": "14:40",
-          "turnover_ratio_pct": 3.6658
-        },
-        {
-          "thscode": "603375.SH",
-          "ticker": "603375",
-          "name": "盛景微",
-          "last_price": 37.74,
-          "price_change_ratio_pct": -9.9928,
-          "first_limit_time": "10:08",
-          "last_limit_time": "14:38",
-          "turnover_ratio_pct": 8.7291
-        },
-        {
-          "thscode": "600722.SH",
-          "ticker": "600722",
-          "name": "金牛化工",
-          "last_price": 12.87,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "14:35",
-          "last_limit_time": "14:35",
-          "turnover_ratio_pct": 14.0891
-        },
-        {
-          "thscode": "002909.SZ",
-          "ticker": "002909",
-          "name": "集泰股份",
-          "last_price": 5.3,
-          "price_change_ratio_pct": -10.017,
-          "first_limit_time": "13:05",
-          "last_limit_time": "14:25",
-          "turnover_ratio_pct": 18.3669
-        },
-        {
-          "thscode": "603960.SH",
-          "ticker": "603960",
-          "name": "克来机电",
-          "last_price": 16.52,
-          "price_change_ratio_pct": -9.9728,
-          "first_limit_time": "13:07",
-          "last_limit_time": "14:23",
-          "turnover_ratio_pct": 15.6799
-        },
-        {
-          "thscode": "603823.SH",
-          "ticker": "603823",
-          "name": "百合花",
-          "last_price": 26.84,
-          "price_change_ratio_pct": -9.9933,
-          "first_limit_time": "13:34",
-          "last_limit_time": "14:21",
-          "turnover_ratio_pct": 8.0586
-        },
-        {
-          "thscode": "600619.SH",
-          "ticker": "600619",
-          "name": "海立股份",
-          "last_price": 15.05,
-          "price_change_ratio_pct": -9.988,
-          "first_limit_time": "13:49",
-          "last_limit_time": "14:19",
-          "turnover_ratio_pct": 8.6767
-        },
-        {
-          "thscode": "600895.SH",
-          "ticker": "600895",
-          "name": "张江高科",
-          "last_price": 28.28,
-          "price_change_ratio_pct": -9.9936,
-          "first_limit_time": "10:31",
-          "last_limit_time": "14:19",
-          "turnover_ratio_pct": 5.8216
-        },
-        {
-          "thscode": "603359.SH",
-          "ticker": "603359",
-          "name": "*ST东珠",
-          "last_price": 0.83,
-          "price_change_ratio_pct": -9.7826,
-          "first_limit_time": "09:25",
-          "last_limit_time": "14:15",
-          "turnover_ratio_pct": 7.5204
-        },
-        {
-          "thscode": "605018.SH",
-          "ticker": "605018",
-          "name": "长华集团",
-          "last_price": 11.75,
-          "price_change_ratio_pct": -10.0306,
-          "first_limit_time": "13:19",
-          "last_limit_time": "13:34",
-          "turnover_ratio_pct": 6.4481
-        },
-        {
-          "thscode": "603358.SH",
-          "ticker": "603358",
-          "name": "华达科技",
-          "last_price": 15.62,
-          "price_change_ratio_pct": -10.023,
-          "first_limit_time": "09:25",
-          "last_limit_time": "13:29",
-          "turnover_ratio_pct": 6.8921
-        },
-        {
-          "thscode": "600261.SH",
-          "ticker": "600261",
-          "name": "阳光照明",
-          "last_price": 3.52,
-          "price_change_ratio_pct": -9.9744,
-          "first_limit_time": "09:35",
-          "last_limit_time": "13:28",
-          "turnover_ratio_pct": 11.6654
-        },
-        {
-          "thscode": "003004.SZ",
-          "ticker": "003004",
-          "name": "声迅股份",
-          "last_price": 36.9,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "10:27",
-          "last_limit_time": "13:05",
-          "turnover_ratio_pct": 5.7021
-        },
-        {
-          "thscode": "002026.SZ",
-          "ticker": "002026",
-          "name": "山东威达",
-          "last_price": 14.47,
-          "price_change_ratio_pct": -10.0124,
-          "first_limit_time": "10:09",
-          "last_limit_time": "11:28",
-          "turnover_ratio_pct": 13.1643
-        },
-        {
-          "thscode": "002388.SZ",
-          "ticker": "002388",
-          "name": "新亚制程",
-          "last_price": 5.0,
-          "price_change_ratio_pct": -10.0719,
-          "first_limit_time": "10:21",
-          "last_limit_time": "11:26",
-          "turnover_ratio_pct": 9.8265
-        },
-        {
-          "thscode": "600467.SH",
-          "ticker": "600467",
-          "name": "好当家",
-          "last_price": 2.98,
-          "price_change_ratio_pct": -9.9698,
-          "first_limit_time": "09:36",
-          "last_limit_time": "11:25",
-          "turnover_ratio_pct": 13.9064
-        },
-        {
-          "thscode": "002265.SZ",
-          "ticker": "002265",
-          "name": "建设工业",
-          "last_price": 20.25,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "11:13",
-          "last_limit_time": "11:13",
-          "turnover_ratio_pct": 2.5033
-        },
-        {
-          "thscode": "603206.SH",
-          "ticker": "603206",
-          "name": "嘉环科技",
-          "last_price": 14.96,
-          "price_change_ratio_pct": -9.988,
-          "first_limit_time": "09:43",
-          "last_limit_time": "11:13",
-          "turnover_ratio_pct": 5.646
-        },
-        {
-          "thscode": "603324.SH",
-          "ticker": "603324",
-          "name": "盛剑科技",
-          "last_price": 28.5,
-          "price_change_ratio_pct": -10.0095,
-          "first_limit_time": "09:35",
-          "last_limit_time": "11:06",
-          "turnover_ratio_pct": 8.099
-        },
-        {
-          "thscode": "002148.SZ",
-          "ticker": "002148",
-          "name": "北纬科技",
-          "last_price": 8.09,
-          "price_change_ratio_pct": -10.0111,
-          "first_limit_time": "09:42",
-          "last_limit_time": "11:05",
-          "turnover_ratio_pct": 18.288
-        },
-        {
-          "thscode": "002724.SZ",
-          "ticker": "002724",
-          "name": "海洋王",
-          "last_price": 9.26,
-          "price_change_ratio_pct": -10.0097,
-          "first_limit_time": "09:30",
-          "last_limit_time": "11:01",
-          "turnover_ratio_pct": 9.8781
-        },
-        {
-          "thscode": "605255.SH",
-          "ticker": "605255",
-          "name": "天普股份",
-          "last_price": 59.85,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "10:43",
-          "last_limit_time": "11:01",
-          "turnover_ratio_pct": 1.4524
-        },
-        {
-          "thscode": "003007.SZ",
-          "ticker": "003007",
-          "name": "直真科技",
-          "last_price": 34.74,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "10:19",
-          "last_limit_time": "10:19",
-          "turnover_ratio_pct": 8.2364
-        },
-        {
-          "thscode": "002226.SZ",
-          "ticker": "002226",
-          "name": "江南化工",
-          "last_price": 6.71,
-          "price_change_ratio_pct": -10.0536,
-          "first_limit_time": "09:31",
-          "last_limit_time": "10:12",
-          "turnover_ratio_pct": 7.3526
-        },
-        {
-          "thscode": "001358.SZ",
-          "ticker": "001358",
-          "name": "兴欣新材",
-          "last_price": 26.78,
-          "price_change_ratio_pct": -9.9832,
-          "first_limit_time": "09:32",
-          "last_limit_time": "10:10",
-          "turnover_ratio_pct": 9.2513
-        },
-        {
-          "thscode": "002579.SZ",
-          "ticker": "002579",
-          "name": "中京电子",
-          "last_price": 16.31,
-          "price_change_ratio_pct": -9.989,
-          "first_limit_time": "09:33",
-          "last_limit_time": "10:04",
-          "turnover_ratio_pct": 13.5373
-        },
-        {
-          "thscode": "603501.SH",
-          "ticker": "603501",
-          "name": "豪威集团",
-          "last_price": 77.33,
-          "price_change_ratio_pct": -9.9977,
-          "first_limit_time": "09:40",
-          "last_limit_time": "10:01",
-          "turnover_ratio_pct": 1.7643
-        },
-        {
-          "thscode": "002774.SZ",
-          "ticker": "002774",
-          "name": "快意电梯",
-          "last_price": 15.39,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "09:30",
-          "last_limit_time": "09:49",
-          "turnover_ratio_pct": 4.1216
-        },
-        {
-          "thscode": "002246.SZ",
-          "ticker": "002246",
-          "name": "北化股份",
-          "last_price": 22.13,
-          "price_change_ratio_pct": -10.0041,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:46",
-          "turnover_ratio_pct": 6.2489
-        },
-        {
-          "thscode": "600537.SH",
-          "ticker": "600537",
-          "name": "*ST亿晶",
-          "last_price": 1.11,
-          "price_change_ratio_pct": -9.7561,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:39",
-          "turnover_ratio_pct": 3.7493
-        },
-        {
-          "thscode": "002703.SZ",
-          "ticker": "002703",
-          "name": "浙江世宝",
-          "last_price": 14.29,
-          "price_change_ratio_pct": -10.0126,
-          "first_limit_time": "09:30",
-          "last_limit_time": "09:37",
-          "turnover_ratio_pct": 3.8233
-        },
-        {
-          "thscode": "002036.SZ",
-          "ticker": "002036",
-          "name": "联创电子",
-          "last_price": 5.49,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "09:30",
-          "last_limit_time": "09:30",
-          "turnover_ratio_pct": 1.5421
-        },
-        {
-          "thscode": "002037.SZ",
-          "ticker": "002037",
-          "name": "保利联合",
-          "last_price": 7.27,
-          "price_change_ratio_pct": -10.0248,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:25",
-          "turnover_ratio_pct": 1.3338
-        },
-        {
-          "thscode": "002531.SZ",
-          "ticker": "002531",
-          "name": "天顺风能",
-          "last_price": 5.09,
-          "price_change_ratio_pct": -10.0707,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:25",
-          "turnover_ratio_pct": 0.6934
-        },
-        {
-          "thscode": "002767.SZ",
-          "ticker": "002767",
-          "name": "先锋电子",
-          "last_price": 15.21,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:25",
-          "turnover_ratio_pct": 1.2107
-        }
-      ]
+      "total": 0,
+      "item": []
     },
     "limit_break": {
-      "total": 23,
-      "item": [
-        {
-          "thscode": "301061.SZ",
-          "ticker": "301061",
-          "name": "匠心家居",
-          "last_price": 51.6,
-          "price_change_ratio_pct": 19.0586,
-          "open_times": 1,
-          "turnover_ratio_pct": 4.4262,
-          "turnover": 418552300.0,
-          "first_seal_time": "14:23",
-          "last_seal_time": "14:24"
-        },
-        {
-          "thscode": "002612.SZ",
-          "ticker": "002612",
-          "name": "朗姿股份",
-          "last_price": 16.63,
-          "price_change_ratio_pct": 9.1924,
-          "open_times": 2,
-          "turnover_ratio_pct": 7.1089,
-          "turnover": 305651020.0,
-          "first_seal_time": "10:16",
-          "last_seal_time": "14:16"
-        },
-        {
-          "thscode": "603151.SH",
-          "ticker": "603151",
-          "name": "邦基科技",
-          "last_price": 19.76,
-          "price_change_ratio_pct": 9.0508,
-          "open_times": 1,
-          "turnover_ratio_pct": 7.392,
-          "turnover": 246543330.0,
-          "first_seal_time": "10:41",
-          "last_seal_time": "11:26"
-        },
-        {
-          "thscode": "002065.SZ",
-          "ticker": "002065",
-          "name": "东华软件",
-          "last_price": 7.99,
-          "price_change_ratio_pct": 8.7075,
-          "open_times": 1,
-          "turnover_ratio_pct": 13.1295,
-          "turnover": 3049104400.0,
-          "first_seal_time": "09:32",
-          "last_seal_time": "09:34"
-        },
-        {
-          "thscode": "002086.SZ",
-          "ticker": "002086",
-          "name": "东方海洋",
-          "last_price": 5.31,
-          "price_change_ratio_pct": 8.1466,
-          "open_times": 2,
-          "turnover_ratio_pct": 55.2705,
-          "turnover": 4505310900.0,
-          "first_seal_time": "10:48",
-          "last_seal_time": "10:50"
-        },
-        {
-          "thscode": "002925.SZ",
-          "ticker": "002925",
-          "name": "盈趣科技",
-          "last_price": 21.36,
-          "price_change_ratio_pct": 7.8788,
-          "open_times": 4,
-          "turnover_ratio_pct": 4.5003,
-          "turnover": 704186860.0,
-          "first_seal_time": "10:12",
-          "last_seal_time": "11:14"
-        },
-        {
-          "thscode": "600861.SH",
-          "ticker": "600861",
-          "name": "北京人力",
-          "last_price": 13.36,
-          "price_change_ratio_pct": 7.7419,
-          "open_times": 1,
-          "turnover_ratio_pct": 1.7457,
-          "turnover": 131042246,
-          "first_seal_time": "14:27",
-          "last_seal_time": "14:31"
-        },
-        {
-          "thscode": "002718.SZ",
-          "ticker": "002718",
-          "name": "友邦吊顶",
-          "last_price": 91.21,
-          "price_change_ratio_pct": 7.559,
-          "open_times": 5,
-          "turnover_ratio_pct": 3.1032,
-          "turnover": 274976490.0,
-          "first_seal_time": "09:35",
-          "last_seal_time": "13:00"
-        },
-        {
-          "thscode": "600961.SH",
-          "ticker": "600961",
-          "name": "株冶集团",
-          "last_price": 16.46,
-          "price_change_ratio_pct": 7.3712,
-          "open_times": 1,
-          "turnover_ratio_pct": 5.2152,
-          "turnover": 915647390.0,
-          "first_seal_time": "10:06",
-          "last_seal_time": "13:00"
-        },
-        {
-          "thscode": "000002.SZ",
-          "ticker": "000002",
-          "name": "万科A",
-          "last_price": 3.06,
-          "price_change_ratio_pct": 6.6202,
-          "open_times": 1,
-          "turnover_ratio_pct": 5.0327,
-          "turnover": 1481937000.0,
-          "first_seal_time": "14:17",
-          "last_seal_time": "14:25"
-        },
-        {
-          "thscode": "600325.SH",
-          "ticker": "600325",
-          "name": "华发股份",
-          "last_price": 1.8,
-          "price_change_ratio_pct": 5.8824,
-          "open_times": 1,
-          "turnover_ratio_pct": 4.5797,
-          "turnover": 224431100.0,
-          "first_seal_time": "14:11",
-          "last_seal_time": "14:31"
-        },
-        {
-          "thscode": "002191.SZ",
-          "ticker": "002191",
-          "name": "劲嘉股份",
-          "last_price": 3.16,
-          "price_change_ratio_pct": 5.6856,
-          "open_times": 3,
-          "turnover_ratio_pct": 4.3417,
-          "turnover": 196282580.0,
-          "first_seal_time": "09:35",
-          "last_seal_time": "09:37"
-        },
-        {
-          "thscode": "002272.SZ",
-          "ticker": "002272",
-          "name": "川润股份",
-          "last_price": 13.03,
-          "price_change_ratio_pct": 5.4207,
-          "open_times": 1,
-          "turnover_ratio_pct": 21.6051,
-          "turnover": 1181686660.0,
-          "first_seal_time": "10:40",
-          "last_seal_time": "13:24"
-        },
-        {
-          "thscode": "000560.SZ",
-          "ticker": "000560",
-          "name": "我爱我家",
-          "last_price": 2.65,
-          "price_change_ratio_pct": 5.1587,
-          "open_times": 1,
-          "turnover_ratio_pct": 16.8658,
-          "turnover": 1045078780.0,
-          "first_seal_time": "14:10",
-          "last_seal_time": "14:30"
-        },
-        {
-          "thscode": "002093.SZ",
-          "ticker": "002093",
-          "name": "国脉科技",
-          "last_price": 7.8,
-          "price_change_ratio_pct": 4.5576,
-          "open_times": 1,
-          "turnover_ratio_pct": 8.7517,
-          "turnover": 691792540.0,
-          "first_seal_time": "09:30",
-          "last_seal_time": "09:30"
-        },
-        {
-          "thscode": "002418.SZ",
-          "ticker": "002418",
-          "name": "康盛股份",
-          "last_price": 3.75,
-          "price_change_ratio_pct": 4.4568,
-          "open_times": 1,
-          "turnover_ratio_pct": 13.8888,
-          "turnover": 602757080.0,
-          "first_seal_time": "09:34",
-          "last_seal_time": "13:00"
-        },
-        {
-          "thscode": "603009.SH",
-          "ticker": "603009",
-          "name": "北特科技",
-          "last_price": 61.5,
-          "price_change_ratio_pct": 4.4497,
-          "open_times": 2,
-          "turnover_ratio_pct": 7.1789,
-          "turnover": 1556360300.0,
-          "first_seal_time": "09:56",
-          "last_seal_time": "10:24"
-        },
-        {
-          "thscode": "002396.SZ",
-          "ticker": "002396",
-          "name": "星网锐捷",
-          "last_price": 24.98,
-          "price_change_ratio_pct": 4.3878,
-          "open_times": 1,
-          "turnover_ratio_pct": 13.888,
-          "turnover": 2669421200.0,
-          "first_seal_time": "09:49",
-          "last_seal_time": "10:35"
-        },
-        {
-          "thscode": "002453.SZ",
-          "ticker": "002453",
-          "name": "华软科技",
-          "last_price": 5.03,
-          "price_change_ratio_pct": 4.1408,
-          "open_times": 1,
-          "turnover_ratio_pct": 13.4494,
-          "turnover": 438727140.0,
-          "first_seal_time": "09:57",
-          "last_seal_time": "10:02"
-        },
-        {
-          "thscode": "000417.SZ",
-          "ticker": "000417",
-          "name": "合百集团",
-          "last_price": 6.35,
-          "price_change_ratio_pct": 2.7508,
-          "open_times": 5,
-          "turnover_ratio_pct": 21.5855,
-          "turnover": 1108365250.0,
-          "first_seal_time": "10:16",
-          "last_seal_time": "13:35"
-        },
-        {
-          "thscode": "000066.SZ",
-          "ticker": "000066",
-          "name": "中国长城",
-          "last_price": 14.55,
-          "price_change_ratio_pct": 2.6817,
-          "open_times": 2,
-          "turnover_ratio_pct": 17.7606,
-          "turnover": 8549922000.0,
-          "first_seal_time": "09:40",
-          "last_seal_time": "09:42"
-        },
-        {
-          "thscode": "002723.SZ",
-          "ticker": "002723",
-          "name": "小崧股份",
-          "last_price": 6.28,
-          "price_change_ratio_pct": 1.2903,
-          "open_times": 1,
-          "turnover_ratio_pct": 6.1921,
-          "turnover": 127724661,
-          "first_seal_time": "09:56",
-          "last_seal_time": "10:01"
-        },
-        {
-          "thscode": "002298.SZ",
-          "ticker": "002298",
-          "name": "中电鑫龙",
-          "last_price": 8.72,
-          "price_change_ratio_pct": 0.3452,
-          "open_times": 2,
-          "turnover_ratio_pct": 29.4301,
-          "turnover": 1800961900.0,
-          "first_seal_time": "09:25",
-          "last_seal_time": "09:38"
-        }
-      ]
+      "total": 0,
+      "item": []
     },
     "status": "success",
     "data_timestamps_ms": [
-      1796654534123,
-      1796654515613,
-      1796654537536
+      1796662232906,
+      1796662243421,
+      1796662243481
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-07T22:42:05+08:00",
+      "fetched_at": "2026-12-08T00:50:21+08:00",
       "reported_total": 5582,
       "rows": 5582,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-07T22:42:17+08:00",
+      "fetched_at": "2026-12-08T00:50:37+08:00",
       "requested": 5589,
       "matches": 5589,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-07T22:42:17+08:00",
+      "fetched_at": "2026-12-08T00:50:39+08:00",
       "requested": 136,
       "matches": 136,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-07T22:42:20+08:00",
+      "fetched_at": "2026-12-08T00:50:42+08:00",
       "requested": 136,
       "matches": 136,
       "calls": 2,
@@ -13576,8 +12838,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1796654540000,
-        1796654540000
+        1796662242000,
+        1796662242000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -13620,11 +12882,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-07T22:42:41+08:00",
+    "completed_at": "2026-12-08T00:51:00+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "47844979474",
+    "run_id": "47871264694",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/47844979474"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/47871264694"
   }
 }

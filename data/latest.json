@@ -1,8 +1,8 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-09T22:41:26+08:00",
+  "generated_at": "2026-12-10T00:23:42+08:00",
   "trade_date": "2026-12-09",
-  "is_trading_day": true,
+  "is_trading_day": false,
   "valid_for_tail_selection": false,
   "validity_profiles": {
     "live_intraday": false,
@@ -11,9 +11,9 @@
     "core_market_data": true
   },
   "validation": {
-    "current_trade_day": true,
+    "current_trade_day": false,
     "latest_trade_time": "2026-12-09T16:15:00+08:00",
-    "freshness_seconds": 23187.0,
+    "freshness_seconds": 29322.6,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -5562,7 +5562,7 @@
       "pct_60d": -6.33,
       "prev_close": 34.0,
       "open": 33.51,
-      "trade_time": "2026-12-09T15:34:01+08:00",
+      "trade_time": "2026-12-09T15:33:37+08:00",
       "high": 33.95,
       "low": 31.75
     },
@@ -8636,7 +8636,7 @@
         "pct_60d": -6.33,
         "prev_close": 34.0,
         "open": 33.51,
-        "trade_time": "2026-12-09T15:34:01+08:00",
+        "trade_time": "2026-12-09T15:33:37+08:00",
         "high": 33.95,
         "low": 31.75
       }
@@ -12238,29 +12238,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1796827269684,
-      1796827270432,
-      1796827271000,
-      1796827272000,
-      1796827273000,
-      1796827274000,
-      1796827275000,
-      1796827275000,
-      1796827276000,
-      1796827277000,
-      1796827278000,
-      1796827279471,
-      1796827280162,
-      1796827280767,
-      1796827281440,
-      1796827282118,
-      1796827282777,
-      1796827283497,
-      1796827284166,
-      1796827284832,
-      1796827285518,
-      1796827286185,
-      1796827286837
+      1796833401818,
+      1796833402666,
+      1796833403000,
+      1796833404000,
+      1796833405000,
+      1796833406000,
+      1796833408000,
+      1796833409000,
+      1796833410000,
+      1796833411000,
+      1796833412000,
+      1796833413354,
+      1796833414192,
+      1796833415012,
+      1796833415818,
+      1796833416630,
+      1796833417442,
+      1796833418273,
+      1796833419112,
+      1796833419981,
+      1796833420798,
+      1796833421665,
+      1796833422476
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -12305,7 +12305,7 @@
           "continue_day_cnt": 1,
           "seal_money": 32235040,
           "max_seal_money": 241588332.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "301252.SZ",
@@ -12321,7 +12321,7 @@
           "continue_day_cnt": 1,
           "seal_money": 33222740,
           "max_seal_money": 259079701.06,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "603040.SH",
@@ -12337,7 +12337,7 @@
           "continue_day_cnt": 3,
           "seal_money": 14292452,
           "max_seal_money": 91470934.5,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "603179.SH",
@@ -12353,7 +12353,7 @@
           "continue_day_cnt": 1,
           "seal_money": 21624057,
           "max_seal_money": 224652295.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "002338.SZ",
@@ -12385,7 +12385,7 @@
           "continue_day_cnt": 1,
           "seal_money": 13446899,
           "max_seal_money": 260249277.6,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "603418.SH",
@@ -12417,7 +12417,7 @@
           "continue_day_cnt": 1,
           "seal_money": 77441862,
           "max_seal_money": 324302030.4,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "603955.SH",
@@ -12465,7 +12465,7 @@
           "continue_day_cnt": 2,
           "seal_money": 66472587,
           "max_seal_money": 407324965.0,
-          "open_times": 21
+          "open_times": null
         },
         {
           "thscode": "601579.SH",
@@ -12481,7 +12481,7 @@
           "continue_day_cnt": 3,
           "seal_money": 14684554,
           "max_seal_money": 15414490.08,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "001212.SZ",
@@ -12497,7 +12497,7 @@
           "continue_day_cnt": 1,
           "seal_money": 40764485,
           "max_seal_money": 164365080.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "003029.SZ",
@@ -12513,7 +12513,7 @@
           "continue_day_cnt": 1,
           "seal_money": 69001878,
           "max_seal_money": 236410805.68,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "603370.SH",
@@ -12545,7 +12545,7 @@
           "continue_day_cnt": 5,
           "seal_money": 68128563,
           "max_seal_money": 475473642.74,
-          "open_times": 6
+          "open_times": null
         },
         {
           "thscode": "600114.SH",
@@ -12577,7 +12577,7 @@
           "continue_day_cnt": 1,
           "seal_money": 2905908.1,
           "max_seal_money": 531565142.16,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "603320.SH",
@@ -12593,7 +12593,7 @@
           "continue_day_cnt": 1,
           "seal_money": 4931234,
           "max_seal_money": 132703771.2,
-          "open_times": 14
+          "open_times": null
         },
         {
           "thscode": "002657.SZ",
@@ -12609,7 +12609,7 @@
           "continue_day_cnt": 1,
           "seal_money": 109111325,
           "max_seal_money": 693164780.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "000555.SZ",
@@ -12625,7 +12625,7 @@
           "continue_day_cnt": 1,
           "seal_money": 112126377,
           "max_seal_money": 575797725.36,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "600933.SH",
@@ -12769,7 +12769,7 @@
           "continue_day_cnt": 2,
           "seal_money": 40829355,
           "max_seal_money": 108210900.0,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "603316.SH",
@@ -12801,7 +12801,7 @@
           "continue_day_cnt": 1,
           "seal_money": 40773213,
           "max_seal_money": 204442371.9,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "002724.SZ",
@@ -12817,7 +12817,7 @@
           "continue_day_cnt": 1,
           "seal_money": 16269686,
           "max_seal_money": 422044308.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "000905.SZ",
@@ -12833,7 +12833,7 @@
           "continue_day_cnt": 1,
           "seal_money": 43348194,
           "max_seal_money": 253300014.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "600198.SH",
@@ -12913,7 +12913,7 @@
           "continue_day_cnt": 4,
           "seal_money": 41359454,
           "max_seal_money": 389184522.08,
-          "open_times": 6
+          "open_times": null
         },
         {
           "thscode": "000592.SZ",
@@ -12929,7 +12929,7 @@
           "continue_day_cnt": 1,
           "seal_money": 100545020,
           "max_seal_money": 1195432655.9,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "002339.SZ",
@@ -12961,7 +12961,7 @@
           "continue_day_cnt": 2,
           "seal_money": 118023150,
           "max_seal_money": 968554351.2,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "300215.SZ",
@@ -12977,7 +12977,7 @@
           "continue_day_cnt": 1,
           "seal_money": 1027200,
           "max_seal_money": 309542400.0,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "603357.SH",
@@ -13009,7 +13009,7 @@
           "continue_day_cnt": 2,
           "seal_money": 5474120,
           "max_seal_money": 125499444.0,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "002467.SZ",
@@ -13041,7 +13041,7 @@
           "continue_day_cnt": 1,
           "seal_money": 79319245,
           "max_seal_money": 390045780.6,
-          "open_times": 1
+          "open_times": null
         },
         {
           "thscode": "000428.SZ",
@@ -13073,7 +13073,7 @@
           "continue_day_cnt": 2,
           "seal_money": 8358850.3,
           "max_seal_money": 176936569.0,
-          "open_times": 7
+          "open_times": null
         },
         {
           "thscode": "600255.SH",
@@ -13089,7 +13089,7 @@
           "continue_day_cnt": 2,
           "seal_money": 35770588,
           "max_seal_money": 222625150.8,
-          "open_times": 2
+          "open_times": null
         },
         {
           "thscode": "603377.SH",
@@ -13105,7 +13105,7 @@
           "continue_day_cnt": 1,
           "seal_money": 211494,
           "max_seal_money": 5918868.66,
-          "open_times": 3
+          "open_times": null
         },
         {
           "thscode": "600654.SH",
@@ -13137,7 +13137,7 @@
           "continue_day_cnt": 1,
           "seal_money": 40913362,
           "max_seal_money": 346802436.0,
-          "open_times": 5
+          "open_times": null
         },
         {
           "thscode": "000826.SZ",
@@ -13153,413 +13153,49 @@
           "continue_day_cnt": 1,
           "seal_money": 13260148.9,
           "max_seal_money": 15170433.85,
-          "open_times": 1
+          "open_times": null
         }
       ]
     },
     "limit_down": {
-      "total": 11,
-      "item": [
-        {
-          "thscode": "600381.SH",
-          "ticker": "600381",
-          "name": "青海春天",
-          "last_price": 5.26,
-          "price_change_ratio_pct": -9.9315,
-          "first_limit_time": "14:52",
-          "last_limit_time": "14:55",
-          "turnover_ratio_pct": 7.1047
-        },
-        {
-          "thscode": "600839.SH",
-          "ticker": "600839",
-          "name": "四川长虹",
-          "last_price": 8.44,
-          "price_change_ratio_pct": -10.0213,
-          "first_limit_time": "13:23",
-          "last_limit_time": "14:47",
-          "turnover_ratio_pct": 15.5235
-        },
-        {
-          "thscode": "000593.SZ",
-          "ticker": "000593",
-          "name": "德龙汇能",
-          "last_price": 19.31,
-          "price_change_ratio_pct": -9.9767,
-          "first_limit_time": "14:11",
-          "last_limit_time": "14:33",
-          "turnover_ratio_pct": 6.8736
-        },
-        {
-          "thscode": "002144.SZ",
-          "ticker": "002144",
-          "name": "宏达高科",
-          "last_price": 9.68,
-          "price_change_ratio_pct": -10.0372,
-          "first_limit_time": "09:38",
-          "last_limit_time": "14:27",
-          "turnover_ratio_pct": 21.8331
-        },
-        {
-          "thscode": "000062.SZ",
-          "ticker": "000062",
-          "name": "深圳华强",
-          "last_price": 25.65,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "11:23",
-          "last_limit_time": "13:00",
-          "turnover_ratio_pct": 8.3888
-        },
-        {
-          "thscode": "002286.SZ",
-          "ticker": "002286",
-          "name": "保龄宝",
-          "last_price": 9.07,
-          "price_change_ratio_pct": -10.0198,
-          "first_limit_time": "09:30",
-          "last_limit_time": "09:36",
-          "turnover_ratio_pct": 4.5204
-        },
-        {
-          "thscode": "603838.SH",
-          "ticker": "603838",
-          "name": "四通股份",
-          "last_price": 12.79,
-          "price_change_ratio_pct": -9.993,
-          "first_limit_time": "09:30",
-          "last_limit_time": "09:30",
-          "turnover_ratio_pct": 1.3775
-        },
-        {
-          "thscode": "600180.SH",
-          "ticker": "600180",
-          "name": "*ST瑞茂",
-          "last_price": 0.77,
-          "price_change_ratio_pct": -10.4651,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:25",
-          "turnover_ratio_pct": 2.0118
-        },
-        {
-          "thscode": "600537.SH",
-          "ticker": "600537",
-          "name": "*ST亿晶",
-          "last_price": 0.9,
-          "price_change_ratio_pct": -10.0,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:25",
-          "turnover_ratio_pct": 0.8436
-        },
-        {
-          "thscode": "603359.SH",
-          "ticker": "603359",
-          "name": "*ST东珠",
-          "last_price": 0.68,
-          "price_change_ratio_pct": -9.3333,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:25",
-          "turnover_ratio_pct": 0.215
-        },
-        {
-          "thscode": "603778.SH",
-          "ticker": "603778",
-          "name": "ST国晟",
-          "last_price": 4.53,
-          "price_change_ratio_pct": -9.9404,
-          "first_limit_time": "09:25",
-          "last_limit_time": "09:25",
-          "turnover_ratio_pct": 0.1179
-        }
-      ]
+      "total": 0,
+      "item": []
     },
     "limit_break": {
-      "total": 21,
-      "item": [
-        {
-          "thscode": "688371.SH",
-          "ticker": "688371",
-          "name": "菲沃泰",
-          "last_price": 21.93,
-          "price_change_ratio_pct": 13.0412,
-          "open_times": 2,
-          "turnover_ratio_pct": 8.3908,
-          "turnover": 616756300.0,
-          "first_seal_time": "09:55",
-          "last_seal_time": "10:34"
-        },
-        {
-          "thscode": "603270.SH",
-          "ticker": "603270",
-          "name": "金帝股份",
-          "last_price": 32.22,
-          "price_change_ratio_pct": 9.8909,
-          "open_times": 13,
-          "turnover_ratio_pct": 22.3788,
-          "turnover": 729210950.0,
-          "first_seal_time": "10:01",
-          "last_seal_time": "14:31"
-        },
-        {
-          "thscode": "603051.SH",
-          "ticker": "603051",
-          "name": "鹿山新材",
-          "last_price": 29.1,
-          "price_change_ratio_pct": 8.5011,
-          "open_times": 16,
-          "turnover_ratio_pct": 24.5544,
-          "turnover": 1139380050.0,
-          "first_seal_time": "09:51",
-          "last_seal_time": "10:37"
-        },
-        {
-          "thscode": "002868.SZ",
-          "ticker": "002868",
-          "name": "绿康生化",
-          "last_price": 21.51,
-          "price_change_ratio_pct": 7.8195,
-          "open_times": 3,
-          "turnover_ratio_pct": 12.7269,
-          "turnover": 293167170.0,
-          "first_seal_time": "09:34",
-          "last_seal_time": "13:51"
-        },
-        {
-          "thscode": "600895.SH",
-          "ticker": "600895",
-          "name": "张江高科",
-          "last_price": 30.02,
-          "price_change_ratio_pct": 7.2143,
-          "open_times": 1,
-          "turnover_ratio_pct": 6.2356,
-          "turnover": 2893279200.0,
-          "first_seal_time": "09:55",
-          "last_seal_time": "10:11"
-        },
-        {
-          "thscode": "002692.SZ",
-          "ticker": "002692",
-          "name": "远程股份",
-          "last_price": 3.95,
-          "price_change_ratio_pct": 7.0461,
-          "open_times": 2,
-          "turnover_ratio_pct": 12.999,
-          "turnover": 359325930.0,
-          "first_seal_time": "09:49",
-          "last_seal_time": "09:50"
-        },
-        {
-          "thscode": "002520.SZ",
-          "ticker": "002520",
-          "name": "日发精机",
-          "last_price": 7.1,
-          "price_change_ratio_pct": 6.6066,
-          "open_times": 2,
-          "turnover_ratio_pct": 19.5588,
-          "turnover": 986417400.0,
-          "first_seal_time": "09:42",
-          "last_seal_time": "10:31"
-        },
-        {
-          "thscode": "000720.SZ",
-          "ticker": "000720",
-          "name": "新能泰山",
-          "last_price": 3.19,
-          "price_change_ratio_pct": 6.3333,
-          "open_times": 1,
-          "turnover_ratio_pct": 6.2701,
-          "turnover": 252807500.0,
-          "first_seal_time": "09:44",
-          "last_seal_time": "10:09"
-        },
-        {
-          "thscode": "603988.SH",
-          "ticker": "603988",
-          "name": "中电电机",
-          "last_price": 16.85,
-          "price_change_ratio_pct": 6.2421,
-          "open_times": 1,
-          "turnover_ratio_pct": 5.4926,
-          "turnover": 215916550.0,
-          "first_seal_time": "11:21",
-          "last_seal_time": "11:21"
-        },
-        {
-          "thscode": "600776.SH",
-          "ticker": "600776",
-          "name": "东方通信",
-          "last_price": 11.82,
-          "price_change_ratio_pct": 5.5357,
-          "open_times": 2,
-          "turnover_ratio_pct": 6.564,
-          "turnover": 753450260.0,
-          "first_seal_time": "09:42",
-          "last_seal_time": "10:18"
-        },
-        {
-          "thscode": "002358.SZ",
-          "ticker": "002358",
-          "name": "森源电气",
-          "last_price": 4.67,
-          "price_change_ratio_pct": 5.1802,
-          "open_times": 1,
-          "turnover_ratio_pct": 5.5385,
-          "turnover": 242654360.0,
-          "first_seal_time": "09:45",
-          "last_seal_time": "09:55"
-        },
-        {
-          "thscode": "600877.SH",
-          "ticker": "600877",
-          "name": "电科芯片",
-          "last_price": 10.7,
-          "price_change_ratio_pct": 5.0049,
-          "open_times": 1,
-          "turnover_ratio_pct": 3.8317,
-          "turnover": 491553300.0,
-          "first_seal_time": "09:39",
-          "last_seal_time": "10:14"
-        },
-        {
-          "thscode": "002222.SZ",
-          "ticker": "002222",
-          "name": "福晶科技",
-          "last_price": 55.85,
-          "price_change_ratio_pct": 4.922,
-          "open_times": 1,
-          "turnover_ratio_pct": 9.4856,
-          "turnover": 2495217300.0,
-          "first_seal_time": "10:02",
-          "last_seal_time": "10:03"
-        },
-        {
-          "thscode": "603103.SH",
-          "ticker": "603103",
-          "name": "横店影视",
-          "last_price": 16.77,
-          "price_change_ratio_pct": 4.486,
-          "open_times": 2,
-          "turnover_ratio_pct": 4.0056,
-          "turnover": 432735080.0,
-          "first_seal_time": "10:12",
-          "last_seal_time": "13:03"
-        },
-        {
-          "thscode": "002990.SZ",
-          "ticker": "002990",
-          "name": "盛视科技",
-          "last_price": 37.43,
-          "price_change_ratio_pct": 4.4073,
-          "open_times": 1,
-          "turnover_ratio_pct": 22.489,
-          "turnover": 1168684960.0,
-          "first_seal_time": "11:17",
-          "last_seal_time": "11:17"
-        },
-        {
-          "thscode": "002331.SZ",
-          "ticker": "002331",
-          "name": "皖通科技",
-          "last_price": 8.06,
-          "price_change_ratio_pct": 4.2691,
-          "open_times": 5,
-          "turnover_ratio_pct": 24.0488,
-          "turnover": 810749370.0,
-          "first_seal_time": "09:25",
-          "last_seal_time": "10:43"
-        },
-        {
-          "thscode": "603151.SH",
-          "ticker": "603151",
-          "name": "邦基科技",
-          "last_price": 19.34,
-          "price_change_ratio_pct": 3.8668,
-          "open_times": 1,
-          "turnover_ratio_pct": 4.9765,
-          "turnover": 169861140.0,
-          "first_seal_time": "09:30",
-          "last_seal_time": "09:30"
-        },
-        {
-          "thscode": "002642.SZ",
-          "ticker": "002642",
-          "name": "荣联科技",
-          "last_price": 12.74,
-          "price_change_ratio_pct": 3.5772,
-          "open_times": 2,
-          "turnover_ratio_pct": 43.1113,
-          "turnover": 3733248300.0,
-          "first_seal_time": "09:30",
-          "last_seal_time": "10:19"
-        },
-        {
-          "thscode": "603711.SH",
-          "ticker": "603711",
-          "name": "香飘飘",
-          "last_price": 12.05,
-          "price_change_ratio_pct": 2.292,
-          "open_times": 1,
-          "turnover_ratio_pct": 7.5562,
-          "turnover": 374799840.0,
-          "first_seal_time": "13:11",
-          "last_seal_time": "13:12"
-        },
-        {
-          "thscode": "603273.SH",
-          "ticker": "603273",
-          "name": "天元智能",
-          "last_price": 14.77,
-          "price_change_ratio_pct": 1.6518,
-          "open_times": 2,
-          "turnover_ratio_pct": 9.0175,
-          "turnover": 297615210.0,
-          "first_seal_time": "09:30",
-          "last_seal_time": "09:39"
-        },
-        {
-          "thscode": "603169.SH",
-          "ticker": "603169",
-          "name": "兰石重装",
-          "last_price": 6.11,
-          "price_change_ratio_pct": 0.9917,
-          "open_times": 1,
-          "turnover_ratio_pct": 12.0496,
-          "turnover": 1002713060.0,
-          "first_seal_time": "09:32",
-          "last_seal_time": "10:14"
-        }
-      ]
+      "total": 0,
+      "item": []
     },
     "status": "success",
     "data_timestamps_ms": [
-      1796827242670,
-      1796827248882,
-      1796827271160
+      1796833401654,
+      1796833377248,
+      1796833383035
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-09T22:40:55+08:00",
+      "fetched_at": "2026-12-10T00:23:03+08:00",
       "reported_total": 5583,
       "rows": 5583,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-09T22:41:04+08:00",
+      "fetched_at": "2026-12-10T00:23:16+08:00",
       "requested": 5590,
       "matches": 5590,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-09T22:41:05+08:00",
+      "fetched_at": "2026-12-10T00:23:17+08:00",
       "requested": 135,
       "matches": 135,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-09T22:41:07+08:00",
+      "fetched_at": "2026-12-10T00:23:20+08:00",
       "requested": 135,
       "matches": 135,
       "calls": 2,
@@ -13572,8 +13208,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1796827268000,
-        1796827268000
+        1796833398000,
+        1796833400000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -13616,11 +13252,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-09T22:41:27+08:00",
+    "completed_at": "2026-12-10T00:23:43+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "48326773865",
+    "run_id": "48348270123",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/48326773865"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/48348270123"
   }
 }

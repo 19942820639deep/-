@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "run_status": "success",
-  "started_at": "2026-12-16T05:32:45+08:00",
-  "completed_at": "2026-12-16T05:33:19+08:00",
+  "started_at": "2026-12-16T06:54:14+08:00",
+  "completed_at": "2026-12-16T06:54:59+08:00",
   "snapshot_updated": true,
-  "snapshot_generated_at": "2026-12-16T05:33:19+08:00",
+  "snapshot_generated_at": "2026-12-16T06:54:58+08:00",
   "trade_date": "2026-12-15",
   "valid_for_tail_selection": false,
   "validity_profiles": {
@@ -16,7 +16,7 @@
   "validation": {
     "current_trade_day": false,
     "latest_trade_time": "2026-12-15T16:15:00+08:00",
-    "freshness_seconds": 47899.2,
+    "freshness_seconds": 52798.4,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -273,8 +273,8 @@
     }
   ],
   "repository": "19942820639deep/-",
-  "run_id": "49652643801",
+  "run_id": "49668111984",
   "run_attempt": "1",
   "event_name": "schedule",
-  "workflow_url": "https://github.com/19942820639deep/-/actions/runs/49652643801"
+  "workflow_url": "https://github.com/19942820639deep/-/actions/runs/49668111984"
 }

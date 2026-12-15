@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-16T05:33:19+08:00",
+  "generated_at": "2026-12-16T06:54:58+08:00",
   "trade_date": "2026-12-15",
   "is_trading_day": false,
   "valid_for_tail_selection": false,
@@ -13,7 +13,7 @@
   "validation": {
     "current_trade_day": false,
     "latest_trade_time": "2026-12-15T16:15:00+08:00",
-    "freshness_seconds": 47899.2,
+    "freshness_seconds": 52798.4,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -2090,7 +2090,7 @@
       "pct_60d": -38.08,
       "prev_close": 78.15,
       "open": 77.08,
-      "trade_time": "2026-12-15T16:15:00+08:00",
+      "trade_time": "2026-12-15T16:14:18+08:00",
       "high": 78.73,
       "low": 75.5,
       "secondary_last": 77.83,
@@ -5697,7 +5697,7 @@
       "pct_60d": -25.61,
       "prev_close": 15.27,
       "open": 15.05,
-      "trade_time": "2026-12-15T15:32:35+08:00",
+      "trade_time": "2026-12-15T15:33:02+08:00",
       "high": 17.51,
       "low": 15.0
     },
@@ -5837,31 +5837,31 @@
       "low": 32.19
     },
     {
-      "symbol": "sz301265",
-      "code": "301265",
-      "name": "华新科技",
-      "last": 21.56,
-      "change": -1.84,
-      "pct": -7.86,
-      "amplitude": 12.52,
-      "turnover_rate": 4.34,
-      "volume_ratio": 1.42,
-      "amount": 227501787.0,
-      "volume": 105749.0,
-      "speed": 0.61,
-      "pe_ttm": 108.08,
-      "float_mv": 5259000000.0,
-      "total_mv": 6531999999.999999,
-      "main_net_hint": -5917.72,
-      "pct_5d": -11.2,
-      "pct_10d": -17.39,
-      "pct_20d": -5.44,
-      "pct_60d": 6.73,
-      "prev_close": 23.4,
-      "open": 23.23,
-      "trade_time": "2026-12-15T16:14:45+08:00",
-      "high": 23.23,
-      "low": 20.3
+      "symbol": "sh688115",
+      "code": "688115",
+      "name": "思林杰",
+      "last": 55.0,
+      "change": 4.83,
+      "pct": 9.63,
+      "amplitude": 12.58,
+      "turnover_rate": 4.65,
+      "volume_ratio": 1.16,
+      "amount": 224642369.0,
+      "volume": 4342314.0,
+      "speed": -0.24,
+      "pe_ttm": 246.63,
+      "float_mv": 5134000000.0,
+      "total_mv": 5134000000.0,
+      "main_net_hint": -640.58,
+      "pct_5d": -1.08,
+      "pct_10d": -1.43,
+      "pct_20d": 17.3,
+      "pct_60d": -5.52,
+      "prev_close": 50.17,
+      "open": 50.7,
+      "trade_time": "2026-12-15T16:14:58+08:00",
+      "high": 55.2,
+      "low": 48.89
     }
   ],
   "market_segments": {
@@ -8720,7 +8720,7 @@
         "pct_60d": -25.61,
         "prev_close": 15.27,
         "open": 15.05,
-        "trade_time": "2026-12-15T15:32:35+08:00",
+        "trade_time": "2026-12-15T15:33:02+08:00",
         "high": 17.51,
         "low": 15.0
       }
@@ -9776,15 +9776,15 @@
         "pct": 1.620799,
         "last": 122.888,
         "amount": 31294069000.0,
-        "constituent_count": 80,
-        "priced_count": 80,
+        "constituent_count": 79,
+        "priced_count": 79,
         "up": 57,
-        "down": 23,
+        "down": 22,
         "flat": 0,
-        "breadth_up_ratio": 0.7125,
-        "median_constituent_pct": 0.77,
-        "average_constituent_pct": 1.6202,
-        "constituent_turnover": 31294069814.0,
+        "breadth_up_ratio": 0.7215,
+        "median_constituent_pct": 0.87,
+        "average_constituent_pct": 1.6572,
+        "constituent_turnover": 31241641282.0,
         "capacity_leaders": [
           {
             "symbol": "sh688825",
@@ -10117,11 +10117,6 @@
             "symbol": "sh688785",
             "code": "688785",
             "name": "恒运昌"
-          },
-          {
-            "symbol": "sh688790",
-            "code": "688790",
-            "name": "昂瑞微-UW"
           },
           {
             "symbol": "sh688797",
@@ -12377,29 +12372,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1797370382669,
-      1797370383347,
-      1797370384000,
-      1797370385000,
-      1797370385000,
-      1797370386000,
-      1797370387000,
-      1797370388000,
-      1797370389000,
-      1797370390000,
-      1797370391000,
-      1797370392027,
-      1797370392681,
-      1797370393319,
-      1797370393947,
-      1797370394589,
-      1797370395208,
-      1797370395858,
-      1797370396478,
-      1797370397100,
-      1797370397763,
-      1797370398391,
-      1797370399035
+      1797375280471,
+      1797375281201,
+      1797375282000,
+      1797375282000,
+      1797375284000,
+      1797375284000,
+      1797375285000,
+      1797375286000,
+      1797375287000,
+      1797375288000,
+      1797375289000,
+      1797375290292,
+      1797375291037,
+      1797375291728,
+      1797375292461,
+      1797375293124,
+      1797375293819,
+      1797375294855,
+      1797375295566,
+      1797375296261,
+      1797375296960,
+      1797375297642,
+      1797375298308
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -13082,35 +13077,35 @@
     },
     "status": "success",
     "data_timestamps_ms": [
-      1797370375556,
-      1797370354296,
-      1797370362780
+      1797375256458,
+      1797375277573,
+      1797375254667
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-16T05:32:50+08:00",
+      "fetched_at": "2026-12-16T06:54:21+08:00",
       "reported_total": 5582,
       "rows": 5582,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-16T05:32:59+08:00",
+      "fetched_at": "2026-12-16T06:54:35+08:00",
       "requested": 5589,
       "matches": 5589,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-16T05:33:00+08:00",
+      "fetched_at": "2026-12-16T06:54:36+08:00",
       "requested": 130,
       "matches": 130,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-16T05:33:01+08:00",
+      "fetched_at": "2026-12-16T06:54:38+08:00",
       "requested": 130,
       "matches": 130,
       "calls": 2,
@@ -13123,8 +13118,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1797370381000,
-        1797370383000
+        1797375278000,
+        1797375278000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -13167,11 +13162,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-16T05:33:19+08:00",
+    "completed_at": "2026-12-16T06:54:59+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "49652643801",
+    "run_id": "49668111984",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/49652643801"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/49668111984"
   }
 }

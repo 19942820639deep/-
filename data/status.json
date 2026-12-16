@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0.0",
   "run_status": "success",
-  "started_at": "2026-12-16T08:01:55+08:00",
-  "completed_at": "2026-12-16T08:02:33+08:00",
+  "started_at": "2026-12-16T09:00:08+08:00",
+  "completed_at": "2026-12-16T09:00:48+08:00",
   "snapshot_updated": true,
-  "snapshot_generated_at": "2026-12-16T08:02:33+08:00",
+  "snapshot_generated_at": "2026-12-16T09:00:47+08:00",
   "trade_date": "2026-12-15",
   "valid_for_tail_selection": false,
   "validity_profiles": {
     "live_intraday": false,
     "midday_close": false,
-    "previous_close": true,
-    "core_market_data": true
+    "previous_close": false,
+    "core_market_data": false
   },
   "validation": {
     "current_trade_day": false,
     "latest_trade_time": "2026-12-15T16:15:00+08:00",
-    "freshness_seconds": 56853.1,
+    "freshness_seconds": 60347.7,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -26,36 +26,38 @@
     "coverage_ratio": 1.0,
     "coverage_pass": true,
     "index_pass": true,
-    "cross_source_matches": 120,
+    "cross_source_matches": 8,
     "cross_source_price_diff_p95": 0.0,
-    "cross_source_time_diff_p95_seconds": 2400.0,
+    "cross_source_time_diff_p95_seconds": 60315.0,
     "cross_source_time_pass": false,
     "cross_source_pass": false,
-    "midday_close_anchor_time": "2026-12-15T15:34:59+08:00",
+    "midday_close_anchor_time": "2026-12-16T09:00:00+08:00",
     "midday_execution_window_pass": false,
     "midday_secondary_time_pass": false,
     "average_stock_price_880003_direct_verified": false,
     "average_stock_price_proxy_pass": true,
-    "kospi_quote_time": "2026-12-16T08:02:33+08:00",
+    "kospi_quote_time": "2026-12-16T09:00:47+08:00",
     "kospi_fresh_pass": true,
     "kospi_midday_1130_aligned": false,
-    "midday_price_cross_pass": true,
+    "midday_price_cross_pass": false,
     "midday_close_pass": false,
     "hithink_configured": true,
-    "hithink_price_cross_matches": 120,
-    "hithink_price_diff_p95": 0.0,
-    "hithink_price_cross_pass": true,
-    "hithink_sector_count": 12,
+    "hithink_price_cross_matches": 0,
+    "hithink_price_diff_p95": null,
+    "hithink_price_cross_pass": false,
+    "hithink_sector_count": 0,
     "sector_data_pass": true,
-    "sector_data_source": "verified",
-    "sector_catalog_count": 710,
-    "sector_industry_count": 320,
-    "sector_concept_count": 390,
-    "sector_candidates_checked": 12,
-    "sector_verified_count": 12,
+    "sector_data_source": "sina_full_catalog_tencent_reprice",
+    "sector_catalog_count": 221,
+    "sector_industry_count": 49,
+    "sector_concept_count": 172,
+    "sector_candidates_checked": 40,
+    "sector_verified_count": 35,
     "sector_supports_new_sector_discovery": true
   },
-  "errors": [],
+  "errors": [
+    "HiThink special: HiThink /api/a-share/special-data/limit-down-pool failed: HiThink /api/a-share/special-data/limit-down-pool: code=5003 message=hotspot_focus pool response missing required pagination"
+  ],
   "average_stock_price_proxy": {
     "status": "derived_proxy",
     "last": 22.979,
@@ -79,10 +81,10 @@
       "amount": 2173604096.0,
       "trade_time": "2026-12-15T16:14:57+08:00",
       "quote_fresh_live": false,
-      "sina_last": 14.53,
-      "sina_trade_time": "2026-12-15T15:34:59+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T09:00:07+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sh600026",
@@ -96,10 +98,10 @@
       "amount": 1110340978.0,
       "trade_time": "2026-12-15T16:14:53+08:00",
       "quote_fresh_live": false,
-      "sina_last": 15.45,
-      "sina_trade_time": "2026-12-15T15:34:59+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T09:00:03+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sh603268",
@@ -113,10 +115,10 @@
       "amount": 533110232.0,
       "trade_time": "2026-12-15T16:14:52+08:00",
       "quote_fresh_live": false,
-      "sina_last": 193.88,
-      "sina_trade_time": "2026-12-15T15:34:59+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T09:00:19+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sh600150",
@@ -131,7 +133,7 @@
       "trade_time": "2026-12-15T16:14:52+08:00",
       "quote_fresh_live": false,
       "sina_last": 36.14,
-      "sina_trade_time": "2026-12-15T15:34:59+08:00",
+      "sina_trade_time": "2026-12-16T09:00:00+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -147,10 +149,10 @@
       "amount": 1890305108.0,
       "trade_time": "2026-12-15T16:15:00+08:00",
       "quote_fresh_live": false,
-      "sina_last": 112.07,
-      "sina_trade_time": "2026-12-15T15:34:59+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T09:00:15+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sh688507",
@@ -164,10 +166,10 @@
       "amount": 1697296257.0,
       "trade_time": "2026-12-15T16:14:48+08:00",
       "quote_fresh_live": false,
-      "sina_last": 173.33,
-      "sina_trade_time": "2026-12-15T15:34:59+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T09:00:00+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sz003021",
@@ -181,10 +183,10 @@
       "amount": 877481914.0,
       "trade_time": "2026-12-15T16:14:51+08:00",
       "quote_fresh_live": false,
-      "sina_last": 99.88,
-      "sina_trade_time": "2026-12-15T16:29:45+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T08:59:36+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sz000559",
@@ -198,10 +200,10 @@
       "amount": 1825183969.0,
       "trade_time": "2026-12-15T16:14:15+08:00",
       "quote_fresh_live": false,
-      "sina_last": 12.09,
-      "sina_trade_time": "2026-12-15T16:29:15+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T08:59:30+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sz301313",
@@ -215,10 +217,10 @@
       "amount": 2228948915.0,
       "trade_time": "2026-12-15T16:14:42+08:00",
       "quote_fresh_live": false,
-      "sina_last": 80.5,
-      "sina_trade_time": "2026-12-15T16:29:30+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T08:59:39+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sz300308",
@@ -232,10 +234,10 @@
       "amount": 11379693709.0,
       "trade_time": "2026-12-15T16:14:51+08:00",
       "quote_fresh_live": false,
-      "sina_last": 418.18,
-      "sina_trade_time": "2026-12-15T16:29:15+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T08:59:30+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sz300502",
@@ -249,10 +251,10 @@
       "amount": 12264471343.0,
       "trade_time": "2026-12-15T16:14:51+08:00",
       "quote_fresh_live": false,
-      "sina_last": 189.0,
-      "sina_trade_time": "2026-12-15T16:29:45+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T08:59:39+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     },
     {
       "symbol": "sz300394",
@@ -266,15 +268,15 @@
       "amount": 6057655201.0,
       "trade_time": "2026-12-15T16:14:51+08:00",
       "quote_fresh_live": false,
-      "sina_last": 143.81,
-      "sina_trade_time": "2026-12-15T16:29:15+08:00",
-      "cross_price_diff": 0.0,
-      "cross_price_pass": true
+      "sina_last": 0.0,
+      "sina_trade_time": "2026-12-16T09:00:00+08:00",
+      "cross_price_diff": null,
+      "cross_price_pass": false
     }
   ],
   "repository": "19942820639deep/-",
-  "run_id": "49679474940",
+  "run_id": "49688656248",
   "run_attempt": "1",
   "event_name": "schedule",
-  "workflow_url": "https://github.com/19942820639deep/-/actions/runs/49679474940"
+  "workflow_url": "https://github.com/19942820639deep/-/actions/runs/49688656248"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-17T18:47:42+08:00",
+  "generated_at": "2026-12-17T19:34:37+08:00",
   "trade_date": "2026-12-17",
   "is_trading_day": true,
   "valid_for_tail_selection": false,
@@ -13,7 +13,7 @@
   "validation": {
     "current_trade_day": true,
     "latest_trade_time": "2026-12-17T16:15:00+08:00",
-    "freshness_seconds": 9162.7,
+    "freshness_seconds": 11977.6,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -33,7 +33,7 @@
     "midday_secondary_time_pass": false,
     "average_stock_price_880003_direct_verified": false,
     "average_stock_price_proxy_pass": true,
-    "kospi_quote_time": "2026-12-17T15:15:00+08:00",
+    "kospi_quote_time": "2026-12-17T19:15:00+08:00",
     "kospi_fresh_pass": false,
     "kospi_midday_1130_aligned": false,
     "midday_price_cross_pass": true,
@@ -191,7 +191,7 @@
       "pct": 2.26,
       "change": 113.97,
       "prev_close": 5039.69,
-      "trade_time": "2026-12-17T15:15:00+08:00",
+      "trade_time": "2026-12-17T19:15:00+08:00",
       "source": "NAVER Finance public quote",
       "market_status": "CLOSE"
     }
@@ -12707,29 +12707,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1797504440789,
-      1797504441553,
-      1797504442000,
-      1797504443000,
-      1797504444000,
-      1797504445000,
-      1797504446000,
-      1797504447000,
-      1797504448000,
-      1797504449000,
-      1797504450000,
-      1797504451567,
-      1797504453133,
-      1797504454602,
-      1797504456193,
-      1797504457055,
-      1797504457917,
-      1797504458601,
-      1797504459307,
-      1797504460013,
-      1797504460727,
-      1797504461512,
-      1797504462534
+      1797507261145,
+      1797507261914,
+      1797507262000,
+      1797507263000,
+      1797507264000,
+      1797507265000,
+      1797507266000,
+      1797507266000,
+      1797507267000,
+      1797507268000,
+      1797507269000,
+      1797507270322,
+      1797507270948,
+      1797507271604,
+      1797507272223,
+      1797507272866,
+      1797507273489,
+      1797507274114,
+      1797507274804,
+      1797507275506,
+      1797507276172,
+      1797507276777,
+      1797507277449
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -14122,35 +14122,35 @@
     },
     "status": "success",
     "data_timestamps_ms": [
-      1797504439484,
-      1797504417557,
-      1797504427604
+      1797507232689,
+      1797507255843,
+      1797507262430
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-17T18:46:50+08:00",
+      "fetched_at": "2026-12-17T19:34:08+08:00",
       "reported_total": 5582,
       "rows": 5582,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-17T18:47:13+08:00",
+      "fetched_at": "2026-12-17T19:34:17+08:00",
       "requested": 5589,
       "matches": 5589,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-17T18:47:16+08:00",
+      "fetched_at": "2026-12-17T19:34:18+08:00",
       "requested": 133,
       "matches": 133,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-17T18:47:19+08:00",
+      "fetched_at": "2026-12-17T19:34:20+08:00",
       "requested": 133,
       "matches": 133,
       "calls": 2,
@@ -14163,8 +14163,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1797504439000,
-        1797504440000
+        1797507257000,
+        1797507261000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -14207,11 +14207,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-17T18:47:43+08:00",
+    "completed_at": "2026-12-17T19:34:38+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "50034865762",
+    "run_id": "50043251845",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/50034865762"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/50043251845"
   }
 }

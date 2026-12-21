@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-21T16:45:37+08:00",
+  "generated_at": "2026-12-21T18:22:56+08:00",
   "trade_date": "2026-12-21",
   "is_trading_day": true,
   "valid_for_tail_selection": false,
@@ -13,7 +13,7 @@
   "validation": {
     "current_trade_day": true,
     "latest_trade_time": "2026-12-21T16:15:00+08:00",
-    "freshness_seconds": 1837.3,
+    "freshness_seconds": 7676.2,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -25,10 +25,10 @@
     "index_pass": true,
     "cross_source_matches": 120,
     "cross_source_price_diff_p95": 0.0,
-    "cross_source_time_diff_p95_seconds": 2400.0,
+    "cross_source_time_diff_p95_seconds": 2399.1,
     "cross_source_time_pass": false,
     "cross_source_pass": false,
-    "midday_close_anchor_time": "2026-12-21T15:35:00+08:00",
+    "midday_close_anchor_time": "2026-12-21T16:29:00+08:00",
     "midday_execution_window_pass": false,
     "midday_secondary_time_pass": false,
     "average_stock_price_880003_direct_verified": false,
@@ -312,7 +312,7 @@
       "trade_time": "2026-12-21T16:14:45+08:00",
       "quote_fresh_live": false,
       "sina_last": 110.0,
-      "sina_trade_time": "2026-12-21T15:35:45+08:00",
+      "sina_trade_time": "2026-12-21T16:29:45+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -329,7 +329,7 @@
       "trade_time": "2026-12-21T16:14:33+08:00",
       "quote_fresh_live": false,
       "sina_last": 12.22,
-      "sina_trade_time": "2026-12-21T15:35:15+08:00",
+      "sina_trade_time": "2026-12-21T16:29:15+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -346,7 +346,7 @@
       "trade_time": "2026-12-21T16:14:30+08:00",
       "quote_fresh_live": false,
       "sina_last": 69.44,
-      "sina_trade_time": "2026-12-21T15:35:15+08:00",
+      "sina_trade_time": "2026-12-21T16:29:15+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -363,7 +363,7 @@
       "trade_time": "2026-12-21T16:14:18+08:00",
       "quote_fresh_live": false,
       "sina_last": 445.58,
-      "sina_trade_time": "2026-12-21T15:35:00+08:00",
+      "sina_trade_time": "2026-12-21T16:29:00+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -380,7 +380,7 @@
       "trade_time": "2026-12-21T16:14:45+08:00",
       "quote_fresh_live": false,
       "sina_last": 195.5,
-      "sina_trade_time": "2026-12-21T15:35:30+08:00",
+      "sina_trade_time": "2026-12-21T16:29:30+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -397,7 +397,7 @@
       "trade_time": "2026-12-21T16:14:00+08:00",
       "quote_fresh_live": false,
       "sina_last": 152.55,
-      "sina_trade_time": "2026-12-21T15:35:00+08:00",
+      "sina_trade_time": "2026-12-21T16:29:00+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     }
@@ -430,7 +430,7 @@
       "high": 457.75,
       "low": 443.0,
       "secondary_last": 445.58,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 445.58,
       "hithink_price_diff": 0.0
@@ -462,7 +462,7 @@
       "high": 201.2,
       "low": 194.77,
       "secondary_last": 195.5,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 195.5,
       "hithink_price_diff": 0.0
@@ -526,7 +526,7 @@
       "high": 209.9,
       "low": 204.66,
       "secondary_last": 208.8,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 208.8,
       "hithink_price_diff": 0.0
@@ -558,7 +558,7 @@
       "high": 30.33,
       "low": 27.15,
       "secondary_last": 29.65,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 29.65,
       "hithink_price_diff": 0.0
@@ -622,7 +622,7 @@
       "high": 79.23,
       "low": 76.88,
       "secondary_last": 78.21,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 78.21,
       "hithink_price_diff": 0.0
@@ -654,7 +654,7 @@
       "high": 154.39,
       "low": 148.19,
       "secondary_last": 152.55,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 152.55,
       "hithink_price_diff": 0.0
@@ -750,7 +750,7 @@
       "high": 19.16,
       "low": 18.46,
       "secondary_last": 18.79,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 18.79,
       "hithink_price_diff": 0.0
@@ -782,7 +782,7 @@
       "high": 36.7,
       "low": 33.36,
       "secondary_last": 35.42,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 35.42,
       "hithink_price_diff": 0.0
@@ -814,7 +814,7 @@
       "high": 13.77,
       "low": 12.52,
       "secondary_last": 13.77,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 13.77,
       "hithink_price_diff": 0.0
@@ -878,7 +878,7 @@
       "high": 69.85,
       "low": 63.9,
       "secondary_last": 69.85,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 69.85,
       "hithink_price_diff": 0.0
@@ -1070,7 +1070,7 @@
       "high": 8.3,
       "low": 7.46,
       "secondary_last": 8.23,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 8.23,
       "hithink_price_diff": 0.0
@@ -1102,7 +1102,7 @@
       "high": 12.66,
       "low": 11.77,
       "secondary_last": 12.6,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 12.6,
       "hithink_price_diff": 0.0
@@ -1198,7 +1198,7 @@
       "high": 564.8,
       "low": 546.24,
       "secondary_last": 553.06,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 553.06,
       "hithink_price_diff": 0.0
@@ -1262,7 +1262,7 @@
       "high": 26.5,
       "low": 23.5,
       "secondary_last": 25.96,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 25.96,
       "hithink_price_diff": 0.0
@@ -1294,7 +1294,7 @@
       "high": 6.2,
       "low": 5.64,
       "secondary_last": 5.77,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 5.77,
       "hithink_price_diff": 0.0
@@ -1358,7 +1358,7 @@
       "high": 50.07,
       "low": 49.0,
       "secondary_last": 49.79,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 49.79,
       "hithink_price_diff": 0.0
@@ -1422,7 +1422,7 @@
       "high": 82.4,
       "low": 80.23,
       "secondary_last": 80.66,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:30:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 80.66,
       "hithink_price_diff": 0.0
@@ -1454,7 +1454,7 @@
       "high": 26.57,
       "low": 25.5,
       "secondary_last": 26.33,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 26.33,
       "hithink_price_diff": 0.0
@@ -1518,7 +1518,7 @@
       "high": 24.11,
       "low": 22.5,
       "secondary_last": 23.1,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 23.1,
       "hithink_price_diff": 0.0
@@ -1614,7 +1614,7 @@
       "high": 14.81,
       "low": 13.96,
       "secondary_last": 14.81,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 14.81,
       "hithink_price_diff": 0.0
@@ -1646,7 +1646,7 @@
       "high": 103.68,
       "low": 100.92,
       "secondary_last": 101.87,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 101.87,
       "hithink_price_diff": 0.0
@@ -1678,7 +1678,7 @@
       "high": 218.96,
       "low": 209.01,
       "secondary_last": 210.9,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 210.9,
       "hithink_price_diff": 0.0
@@ -1710,7 +1710,7 @@
       "high": 36.4,
       "low": 33.09,
       "secondary_last": 35.84,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 35.84,
       "hithink_price_diff": 0.0
@@ -1774,7 +1774,7 @@
       "high": 11.8,
       "low": 10.75,
       "secondary_last": 11.75,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 11.75,
       "hithink_price_diff": 0.0
@@ -1806,7 +1806,7 @@
       "high": 18.97,
       "low": 17.97,
       "secondary_last": 18.57,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 18.57,
       "hithink_price_diff": 0.0
@@ -1870,7 +1870,7 @@
       "high": 158.6,
       "low": 145.01,
       "secondary_last": 152.95,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 152.95,
       "hithink_price_diff": 0.0
@@ -1966,7 +1966,7 @@
       "high": 51.7,
       "low": 47.71,
       "secondary_last": 50.68,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:30:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 50.68,
       "hithink_price_diff": 0.0
@@ -1998,7 +1998,7 @@
       "high": 37.38,
       "low": 35.05,
       "secondary_last": 37.3,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 37.3,
       "hithink_price_diff": 0.0
@@ -2062,7 +2062,7 @@
       "high": 68.33,
       "low": 65.51,
       "secondary_last": 67.55,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 67.55,
       "hithink_price_diff": 0.0
@@ -2126,7 +2126,7 @@
       "high": 16.77,
       "low": 14.39,
       "secondary_last": 15.99,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 15.99,
       "hithink_price_diff": 0.0
@@ -2158,7 +2158,7 @@
       "high": 20.2,
       "low": 18.28,
       "secondary_last": 19.17,
-      "secondary_trade_time": "2026-12-21T15:36:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:30:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 19.17,
       "hithink_price_diff": 0.0
@@ -2190,7 +2190,7 @@
       "high": 71.82,
       "low": 69.69,
       "secondary_last": 71.44,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 71.44,
       "hithink_price_diff": 0.0
@@ -2318,7 +2318,7 @@
       "high": 217.01,
       "low": 211.36,
       "secondary_last": 212.86,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 212.86,
       "hithink_price_diff": 0.0
@@ -2414,7 +2414,7 @@
       "high": 35.89,
       "low": 34.33,
       "secondary_last": 35.43,
-      "secondary_trade_time": "2026-12-21T15:36:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:30:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 35.43,
       "hithink_price_diff": 0.0
@@ -2446,7 +2446,7 @@
       "high": 23.42,
       "low": 22.46,
       "secondary_last": 23.31,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 23.31,
       "hithink_price_diff": 0.0
@@ -2510,7 +2510,7 @@
       "high": 132.0,
       "low": 127.88,
       "secondary_last": 128.54,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 128.54,
       "hithink_price_diff": 0.0
@@ -2542,7 +2542,7 @@
       "high": 7.46,
       "low": 7.1,
       "secondary_last": 7.28,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 7.28,
       "hithink_price_diff": 0.0
@@ -2606,7 +2606,7 @@
       "high": 112.02,
       "low": 100.8,
       "secondary_last": 110.0,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 110.0,
       "hithink_price_diff": 0.0
@@ -2638,7 +2638,7 @@
       "high": 29.56,
       "low": 28.66,
       "secondary_last": 28.96,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 28.96,
       "hithink_price_diff": 0.0
@@ -2670,7 +2670,7 @@
       "high": 58.01,
       "low": 54.96,
       "secondary_last": 56.4,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 56.4,
       "hithink_price_diff": 0.0
@@ -2702,7 +2702,7 @@
       "high": 5.74,
       "low": 5.31,
       "secondary_last": 5.63,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 5.63,
       "hithink_price_diff": 0.0
@@ -2734,7 +2734,7 @@
       "high": 28.49,
       "low": 27.67,
       "secondary_last": 28.35,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 28.35,
       "hithink_price_diff": 0.0
@@ -2798,7 +2798,7 @@
       "high": 4.35,
       "low": 3.94,
       "secondary_last": 4.35,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 4.35,
       "hithink_price_diff": 0.0
@@ -2894,7 +2894,7 @@
       "high": 11.33,
       "low": 9.7,
       "secondary_last": 10.83,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 10.83,
       "hithink_price_diff": 0.0
@@ -2926,7 +2926,7 @@
       "high": 29.35,
       "low": 25.73,
       "secondary_last": 28.81,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 28.81,
       "hithink_price_diff": 0.0
@@ -3022,7 +3022,7 @@
       "high": 93.99,
       "low": 91.76,
       "secondary_last": 92.1,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 92.1,
       "hithink_price_diff": 0.0
@@ -3086,7 +3086,7 @@
       "high": 50.55,
       "low": 46.71,
       "secondary_last": 49.75,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 49.75,
       "hithink_price_diff": 0.0
@@ -3118,7 +3118,7 @@
       "high": 4.4,
       "low": 4.31,
       "secondary_last": 4.37,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 4.37,
       "hithink_price_diff": 0.0
@@ -3150,7 +3150,7 @@
       "high": 28.45,
       "low": 26.96,
       "secondary_last": 27.69,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 27.69,
       "hithink_price_diff": 0.0
@@ -3214,7 +3214,7 @@
       "high": 224.44,
       "low": 215.88,
       "secondary_last": 219.55,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 219.55,
       "hithink_price_diff": 0.0
@@ -3246,7 +3246,7 @@
       "high": 76.4,
       "low": 74.96,
       "secondary_last": 75.12,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 75.12,
       "hithink_price_diff": 0.0
@@ -3278,7 +3278,7 @@
       "high": 127.2,
       "low": 121.91,
       "secondary_last": 123.77,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 123.77,
       "hithink_price_diff": 0.0
@@ -3406,7 +3406,7 @@
       "high": 5.97,
       "low": 5.62,
       "secondary_last": 5.97,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 5.97,
       "hithink_price_diff": 0.0
@@ -3438,7 +3438,7 @@
       "high": 27.6,
       "low": 22.78,
       "secondary_last": 26.28,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 26.28,
       "hithink_price_diff": 0.0
@@ -3470,7 +3470,7 @@
       "high": 5.16,
       "low": 4.82,
       "secondary_last": 5.04,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 5.04,
       "hithink_price_diff": 0.0
@@ -3502,7 +3502,7 @@
       "high": 88.34,
       "low": 73.5,
       "secondary_last": 88.34,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 88.34,
       "hithink_price_diff": 0.0
@@ -3598,7 +3598,7 @@
       "high": 20.72,
       "low": 18.53,
       "secondary_last": 20.37,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 20.37,
       "hithink_price_diff": 0.0
@@ -3662,7 +3662,7 @@
       "high": 12.75,
       "low": 11.64,
       "secondary_last": 12.75,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 12.75,
       "hithink_price_diff": 0.0
@@ -3694,7 +3694,7 @@
       "high": 16.46,
       "low": 15.62,
       "secondary_last": 16.46,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 16.46,
       "hithink_price_diff": 0.0
@@ -3726,7 +3726,7 @@
       "high": 19.52,
       "low": 17.05,
       "secondary_last": 19.52,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 19.52,
       "hithink_price_diff": 0.0
@@ -3758,7 +3758,7 @@
       "high": 104.5,
       "low": 93.54,
       "secondary_last": 101.4,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 101.4,
       "hithink_price_diff": 0.0
@@ -3790,7 +3790,7 @@
       "high": 59.89,
       "low": 51.0,
       "secondary_last": 59.89,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 59.89,
       "hithink_price_diff": 0.0
@@ -3822,7 +3822,7 @@
       "high": 14.64,
       "low": 12.3,
       "secondary_last": 14.64,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 14.64,
       "hithink_price_diff": 0.0
@@ -3854,7 +3854,7 @@
       "high": 37.23,
       "low": 33.4,
       "secondary_last": 36.56,
-      "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:45+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 36.56,
       "hithink_price_diff": 0.0
@@ -3950,7 +3950,7 @@
       "high": 68.5,
       "low": 56.03,
       "secondary_last": 66.55,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 66.55,
       "hithink_price_diff": 0.0
@@ -4014,7 +4014,7 @@
       "high": 7.55,
       "low": 6.98,
       "secondary_last": 7.55,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 7.55,
       "hithink_price_diff": 0.0
@@ -4046,7 +4046,7 @@
       "high": 10.97,
       "low": 10.05,
       "secondary_last": 10.97,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 10.97,
       "hithink_price_diff": 0.0
@@ -4078,7 +4078,7 @@
       "high": 14.05,
       "low": 12.73,
       "secondary_last": 14.05,
-      "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:15+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 14.05,
       "hithink_price_diff": 0.0
@@ -4110,7 +4110,7 @@
       "high": 3.68,
       "low": 3.4,
       "secondary_last": 3.55,
-      "secondary_trade_time": "2026-12-21T15:36:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:30:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 3.55,
       "hithink_price_diff": 0.0
@@ -4142,7 +4142,7 @@
       "high": 48.75,
       "low": 41.3,
       "secondary_last": 46.56,
-      "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:00+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 46.56,
       "hithink_price_diff": 0.0
@@ -4174,7 +4174,7 @@
       "high": 56.33,
       "low": 50.68,
       "secondary_last": 55.2,
-      "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+      "secondary_trade_time": "2026-12-21T16:29:30+08:00",
       "source_price_diff": 0.0,
       "hithink_last": 55.2,
       "hithink_price_diff": 0.0
@@ -5751,7 +5751,7 @@
       "pct_60d": 15.69,
       "prev_close": 21.3,
       "open": 21.3,
-      "trade_time": "2026-12-21T15:32:37+08:00",
+      "trade_time": "2026-12-21T15:32:31+08:00",
       "high": 27.69,
       "low": 21.3
     },
@@ -5893,7 +5893,7 @@
         "high": 30.33,
         "low": 27.15,
         "secondary_last": 29.65,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 29.65,
         "hithink_price_diff": 0.0
@@ -5925,7 +5925,7 @@
         "high": 79.23,
         "low": 76.88,
         "secondary_last": 78.21,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 78.21,
         "hithink_price_diff": 0.0
@@ -5989,7 +5989,7 @@
         "high": 19.16,
         "low": 18.46,
         "secondary_last": 18.79,
-        "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:15+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 18.79,
         "hithink_price_diff": 0.0
@@ -6021,7 +6021,7 @@
         "high": 36.7,
         "low": 33.36,
         "secondary_last": 35.42,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 35.42,
         "hithink_price_diff": 0.0
@@ -6053,7 +6053,7 @@
         "high": 13.77,
         "low": 12.52,
         "secondary_last": 13.77,
-        "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:15+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 13.77,
         "hithink_price_diff": 0.0
@@ -6117,7 +6117,7 @@
         "high": 69.85,
         "low": 63.9,
         "secondary_last": 69.85,
-        "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:15+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 69.85,
         "hithink_price_diff": 0.0
@@ -6213,7 +6213,7 @@
         "high": 8.3,
         "low": 7.46,
         "secondary_last": 8.23,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 8.23,
         "hithink_price_diff": 0.0
@@ -6309,7 +6309,7 @@
         "high": 564.8,
         "low": 546.24,
         "secondary_last": 553.06,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 553.06,
         "hithink_price_diff": 0.0
@@ -6341,7 +6341,7 @@
         "high": 6.2,
         "low": 5.64,
         "secondary_last": 5.77,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 5.77,
         "hithink_price_diff": 0.0
@@ -6373,7 +6373,7 @@
         "high": 50.07,
         "low": 49.0,
         "secondary_last": 49.79,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 49.79,
         "hithink_price_diff": 0.0
@@ -6437,7 +6437,7 @@
         "high": 82.4,
         "low": 80.23,
         "secondary_last": 80.66,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:30:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 80.66,
         "hithink_price_diff": 0.0
@@ -6469,7 +6469,7 @@
         "high": 26.57,
         "low": 25.5,
         "secondary_last": 26.33,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 26.33,
         "hithink_price_diff": 0.0
@@ -6533,7 +6533,7 @@
         "high": 24.11,
         "low": 22.5,
         "secondary_last": 23.1,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 23.1,
         "hithink_price_diff": 0.0
@@ -6629,7 +6629,7 @@
         "high": 14.81,
         "low": 13.96,
         "secondary_last": 14.81,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 14.81,
         "hithink_price_diff": 0.0
@@ -6661,7 +6661,7 @@
         "high": 103.68,
         "low": 100.92,
         "secondary_last": 101.87,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 101.87,
         "hithink_price_diff": 0.0
@@ -6725,7 +6725,7 @@
         "high": 11.8,
         "low": 10.75,
         "secondary_last": 11.75,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 11.75,
         "hithink_price_diff": 0.0
@@ -6789,7 +6789,7 @@
         "high": 51.7,
         "low": 47.71,
         "secondary_last": 50.68,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:30:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 50.68,
         "hithink_price_diff": 0.0
@@ -6821,7 +6821,7 @@
         "high": 37.38,
         "low": 35.05,
         "secondary_last": 37.3,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 37.3,
         "hithink_price_diff": 0.0
@@ -6855,7 +6855,7 @@
         "high": 457.75,
         "low": 443.0,
         "secondary_last": 445.58,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 445.58,
         "hithink_price_diff": 0.0
@@ -6887,7 +6887,7 @@
         "high": 201.2,
         "low": 194.77,
         "secondary_last": 195.5,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 195.5,
         "hithink_price_diff": 0.0
@@ -6919,7 +6919,7 @@
         "high": 209.9,
         "low": 204.66,
         "secondary_last": 208.8,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 208.8,
         "hithink_price_diff": 0.0
@@ -6951,7 +6951,7 @@
         "high": 154.39,
         "low": 148.19,
         "secondary_last": 152.55,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 152.55,
         "hithink_price_diff": 0.0
@@ -6983,7 +6983,7 @@
         "high": 12.66,
         "low": 11.77,
         "secondary_last": 12.6,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 12.6,
         "hithink_price_diff": 0.0
@@ -7015,7 +7015,7 @@
         "high": 26.5,
         "low": 23.5,
         "secondary_last": 25.96,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 25.96,
         "hithink_price_diff": 0.0
@@ -7047,7 +7047,7 @@
         "high": 218.96,
         "low": 209.01,
         "secondary_last": 210.9,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 210.9,
         "hithink_price_diff": 0.0
@@ -7079,7 +7079,7 @@
         "high": 36.4,
         "low": 33.09,
         "secondary_last": 35.84,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 35.84,
         "hithink_price_diff": 0.0
@@ -7111,7 +7111,7 @@
         "high": 18.97,
         "low": 17.97,
         "secondary_last": 18.57,
-        "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:15+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 18.57,
         "hithink_price_diff": 0.0
@@ -7143,7 +7143,7 @@
         "high": 158.6,
         "low": 145.01,
         "secondary_last": 152.95,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 152.95,
         "hithink_price_diff": 0.0
@@ -7175,7 +7175,7 @@
         "high": 68.33,
         "low": 65.51,
         "secondary_last": 67.55,
-        "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:15+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 67.55,
         "hithink_price_diff": 0.0
@@ -7207,7 +7207,7 @@
         "high": 16.77,
         "low": 14.39,
         "secondary_last": 15.99,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 15.99,
         "hithink_price_diff": 0.0
@@ -7239,7 +7239,7 @@
         "high": 132.0,
         "low": 127.88,
         "secondary_last": 128.54,
-        "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:15+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 128.54,
         "hithink_price_diff": 0.0
@@ -7271,7 +7271,7 @@
         "high": 58.01,
         "low": 54.96,
         "secondary_last": 56.4,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 56.4,
         "hithink_price_diff": 0.0
@@ -7303,7 +7303,7 @@
         "high": 29.35,
         "low": 25.73,
         "secondary_last": 28.81,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 28.81,
         "hithink_price_diff": 0.0
@@ -7335,7 +7335,7 @@
         "high": 50.55,
         "low": 46.71,
         "secondary_last": 49.75,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 49.75,
         "hithink_price_diff": 0.0
@@ -7367,7 +7367,7 @@
         "high": 224.44,
         "low": 215.88,
         "secondary_last": 219.55,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 219.55,
         "hithink_price_diff": 0.0
@@ -7399,7 +7399,7 @@
         "high": 127.2,
         "low": 121.91,
         "secondary_last": 123.77,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 123.77,
         "hithink_price_diff": 0.0
@@ -7431,7 +7431,7 @@
         "high": 27.6,
         "low": 22.78,
         "secondary_last": 26.28,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 26.28,
         "hithink_price_diff": 0.0
@@ -7463,7 +7463,7 @@
         "high": 5.16,
         "low": 4.82,
         "secondary_last": 5.04,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 5.04,
         "hithink_price_diff": 0.0
@@ -7495,7 +7495,7 @@
         "high": 88.34,
         "low": 73.5,
         "secondary_last": 88.34,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 88.34,
         "hithink_price_diff": 0.0
@@ -7527,7 +7527,7 @@
         "high": 20.72,
         "low": 18.53,
         "secondary_last": 20.37,
-        "secondary_trade_time": "2026-12-21T15:35:15+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:15+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 20.37,
         "hithink_price_diff": 0.0
@@ -7559,7 +7559,7 @@
         "high": 19.52,
         "low": 17.05,
         "secondary_last": 19.52,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 19.52,
         "hithink_price_diff": 0.0
@@ -7591,7 +7591,7 @@
         "high": 104.5,
         "low": 93.54,
         "secondary_last": 101.4,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 101.4,
         "hithink_price_diff": 0.0
@@ -7623,7 +7623,7 @@
         "high": 59.89,
         "low": 51.0,
         "secondary_last": 59.89,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 59.89,
         "hithink_price_diff": 0.0
@@ -7655,7 +7655,7 @@
         "high": 14.64,
         "low": 12.3,
         "secondary_last": 14.64,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 14.64,
         "hithink_price_diff": 0.0
@@ -7687,7 +7687,7 @@
         "high": 37.23,
         "low": 33.4,
         "secondary_last": 36.56,
-        "secondary_trade_time": "2026-12-21T15:35:45+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:45+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 36.56,
         "hithink_price_diff": 0.0
@@ -7719,7 +7719,7 @@
         "high": 68.5,
         "low": 56.03,
         "secondary_last": 66.55,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 66.55,
         "hithink_price_diff": 0.0
@@ -7751,7 +7751,7 @@
         "high": 48.75,
         "low": 41.3,
         "secondary_last": 46.56,
-        "secondary_trade_time": "2026-12-21T15:35:00+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:00+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 46.56,
         "hithink_price_diff": 0.0
@@ -7783,7 +7783,7 @@
         "high": 56.33,
         "low": 50.68,
         "secondary_last": 55.2,
-        "secondary_trade_time": "2026-12-21T15:35:30+08:00",
+        "secondary_trade_time": "2026-12-21T16:29:30+08:00",
         "source_price_diff": 0.0,
         "hithink_last": 55.2,
         "hithink_price_diff": 0.0
@@ -8725,7 +8725,7 @@
         "pct_60d": 15.69,
         "prev_close": 21.3,
         "open": 21.3,
-        "trade_time": "2026-12-21T15:32:37+08:00",
+        "trade_time": "2026-12-21T15:32:31+08:00",
         "high": 27.69,
         "low": 21.3
       }
@@ -13605,29 +13605,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1797842720997,
-      1797842721818,
-      1797842722000,
-      1797842723000,
-      1797842724000,
-      1797842725000,
-      1797842726000,
-      1797842726000,
-      1797842727000,
-      1797842728000,
-      1797842729000,
-      1797842730097,
-      1797842730766,
-      1797842731326,
-      1797842731972,
-      1797842732572,
-      1797842733295,
-      1797842734033,
-      1797842734611,
-      1797842735387,
-      1797842735978,
-      1797842736612,
-      1797842737191
+      1797848559500,
+      1797848560179,
+      1797848561000,
+      1797848561000,
+      1797848562000,
+      1797848563000,
+      1797848564000,
+      1797848565000,
+      1797848566000,
+      1797848567000,
+      1797848568000,
+      1797848568695,
+      1797848569363,
+      1797848570031,
+      1797848570685,
+      1797848571381,
+      1797848572049,
+      1797848572703,
+      1797848573362,
+      1797848574033,
+      1797848574693,
+      1797848575349,
+      1797848576002
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -15668,35 +15668,35 @@
     },
     "status": "success",
     "data_timestamps_ms": [
-      1797842709308,
-      1797842720777,
-      1797842702927
+      1797848557663,
+      1797848560390,
+      1797848556678
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-21T16:45:04+08:00",
+      "fetched_at": "2026-12-21T18:22:26+08:00",
       "reported_total": 5583,
       "rows": 5583,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-21T16:45:16+08:00",
+      "fetched_at": "2026-12-21T18:22:35+08:00",
       "requested": 5590,
       "matches": 5590,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-21T16:45:17+08:00",
+      "fetched_at": "2026-12-21T18:22:36+08:00",
       "requested": 135,
       "matches": 135,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-21T16:45:19+08:00",
+      "fetched_at": "2026-12-21T18:22:38+08:00",
       "requested": 135,
       "matches": 135,
       "calls": 2,
@@ -15709,8 +15709,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1797842720000,
-        1797842720000
+        1797848558000,
+        1797848558000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -15753,11 +15753,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-21T16:45:38+08:00",
+    "completed_at": "2026-12-21T18:22:56+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "50762879898",
+    "run_id": "50779434443",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/50762879898"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/50779434443"
   }
 }

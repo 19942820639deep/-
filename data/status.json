@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "run_status": "success",
-  "started_at": "2026-12-22T18:37:46+08:00",
-  "completed_at": "2026-12-22T18:38:28+08:00",
+  "started_at": "2026-12-22T18:59:39+08:00",
+  "completed_at": "2026-12-22T19:00:15+08:00",
   "snapshot_updated": true,
-  "snapshot_generated_at": "2026-12-22T18:38:27+08:00",
+  "snapshot_generated_at": "2026-12-22T19:00:14+08:00",
   "trade_date": "2026-12-22",
   "valid_for_tail_selection": false,
   "validity_profiles": {
@@ -16,7 +16,7 @@
   "validation": {
     "current_trade_day": true,
     "latest_trade_time": "2026-12-22T16:15:00+08:00",
-    "freshness_seconds": 8607.3,
+    "freshness_seconds": 9914.9,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -36,8 +36,8 @@
     "midday_secondary_time_pass": false,
     "average_stock_price_880003_direct_verified": false,
     "average_stock_price_proxy_pass": true,
-    "kospi_quote_time": "2026-12-22T15:15:00+08:00",
-    "kospi_fresh_pass": false,
+    "kospi_quote_time": "2026-12-22T19:00:00+08:00",
+    "kospi_fresh_pass": true,
     "kospi_midday_1130_aligned": false,
     "midday_price_cross_pass": true,
     "midday_close_pass": false,
@@ -273,8 +273,8 @@
     }
   ],
   "repository": "19942820639deep/-",
-  "run_id": "51036021309",
+  "run_id": "51040229169",
   "run_attempt": "1",
   "event_name": "schedule",
-  "workflow_url": "https://github.com/19942820639deep/-/actions/runs/51036021309"
+  "workflow_url": "https://github.com/19942820639deep/-/actions/runs/51040229169"
 }

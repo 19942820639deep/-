@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-23T20:08:43+08:00",
+  "generated_at": "2026-12-23T21:35:42+08:00",
   "trade_date": "2026-12-23",
   "is_trading_day": true,
   "valid_for_tail_selection": false,
@@ -13,7 +13,7 @@
   "validation": {
     "current_trade_day": true,
     "latest_trade_time": "2026-12-23T16:15:00+08:00",
-    "freshness_seconds": 14023.5,
+    "freshness_seconds": 19242.3,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -12382,29 +12382,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1798027706400,
-      1798027707120,
-      1798027707000,
-      1798027708000,
-      1798027709000,
-      1798027710000,
-      1798027711000,
-      1798027712000,
-      1798027713000,
-      1798027714000,
-      1798027714000,
-      1798027715776,
-      1798027716421,
-      1798027717056,
-      1798027717734,
-      1798027718393,
-      1798027719184,
-      1798027719886,
-      1798027720571,
-      1798027721215,
-      1798027722070,
-      1798027722729,
-      1798027723382
+      1798032926441,
+      1798032927157,
+      1798032927000,
+      1798032928000,
+      1798032929000,
+      1798032930000,
+      1798032931000,
+      1798032931000,
+      1798032932000,
+      1798032933000,
+      1798032934000,
+      1798032935346,
+      1798032935981,
+      1798032936615,
+      1798032937200,
+      1798032937791,
+      1798032938432,
+      1798032939004,
+      1798032939612,
+      1798032940200,
+      1798032940956,
+      1798032941566,
+      1798032942149
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -13559,35 +13559,35 @@
     },
     "status": "success",
     "data_timestamps_ms": [
-      1798027696023,
-      1798027704305,
-      1798027690496
+      1798032923965,
+      1798032908788,
+      1798032925271
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-23T20:08:13+08:00",
+      "fetched_at": "2026-12-23T21:35:10+08:00",
       "reported_total": 5584,
       "rows": 5584,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-23T20:08:23+08:00",
+      "fetched_at": "2026-12-23T21:35:21+08:00",
       "requested": 5591,
       "matches": 5591,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-23T20:08:23+08:00",
+      "fetched_at": "2026-12-23T21:35:22+08:00",
       "requested": 136,
       "matches": 136,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-23T20:08:25+08:00",
+      "fetched_at": "2026-12-23T21:35:24+08:00",
       "requested": 136,
       "matches": 136,
       "calls": 2,
@@ -13600,8 +13600,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1798027703000,
-        1798027706000
+        1798032925000,
+        1798032925000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -13644,11 +13644,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-23T20:08:44+08:00",
+    "completed_at": "2026-12-23T21:35:43+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "51328349483",
+    "run_id": "51345229318",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/51328349483"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/51345229318"
   }
 }

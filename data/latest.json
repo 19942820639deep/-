@@ -1,6 +1,6 @@
 {
   "schema_version": "2.2.0",
-  "generated_at": "2026-12-24T16:42:50+08:00",
+  "generated_at": "2026-12-24T18:06:03+08:00",
   "trade_date": "2026-12-24",
   "is_trading_day": true,
   "valid_for_tail_selection": false,
@@ -13,7 +13,7 @@
   "validation": {
     "current_trade_day": true,
     "latest_trade_time": "2026-12-24T16:15:00+08:00",
-    "freshness_seconds": 1670.2,
+    "freshness_seconds": 6663.6,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -28,7 +28,7 @@
     "cross_source_time_diff_p95_seconds": 2400.0,
     "cross_source_time_pass": false,
     "cross_source_pass": false,
-    "midday_close_anchor_time": "2026-12-24T15:35:15+08:00",
+    "midday_close_anchor_time": "2026-12-24T15:35:00+08:00",
     "midday_execution_window_pass": false,
     "midday_secondary_time_pass": false,
     "average_stock_price_880003_direct_verified": false,
@@ -4052,6 +4052,38 @@
       "hithink_price_diff": 0.0
     },
     {
+      "symbol": "sh603712",
+      "code": "603712",
+      "name": "七一二",
+      "last": 13.81,
+      "change": -0.37,
+      "pct": -2.61,
+      "amplitude": 5.78,
+      "turnover_rate": 8.87,
+      "volume_ratio": 1.21,
+      "amount": 938145450.0,
+      "volume": 684415.0,
+      "speed": 0.58,
+      "pe_ttm": -25.01,
+      "float_mv": 10661000000.0,
+      "total_mv": 10661000000.0,
+      "main_net_hint": -2579.26,
+      "pct_5d": 24.53,
+      "pct_10d": 26.47,
+      "pct_20d": 37.41,
+      "pct_60d": 19.67,
+      "prev_close": 14.18,
+      "open": 13.99,
+      "trade_time": "2026-12-24T16:14:50+08:00",
+      "high": 14.17,
+      "low": 13.35,
+      "secondary_last": 13.81,
+      "secondary_trade_time": "2026-12-24T15:34:58+08:00",
+      "source_price_diff": 0.0,
+      "hithink_last": 13.81,
+      "hithink_price_diff": 0.0
+    },
+    {
       "symbol": "sh603112",
       "code": "603112",
       "name": "华翔股份",
@@ -4236,12 +4268,7 @@
       "open": 59.34,
       "trade_time": "2026-12-24T16:14:45+08:00",
       "high": 66.84,
-      "low": 59.34,
-      "secondary_last": 65.8,
-      "secondary_trade_time": "2026-12-24T15:35:30+08:00",
-      "source_price_diff": 0.0,
-      "hithink_last": 65.8,
-      "hithink_price_diff": 0.0
+      "low": 59.34
     },
     {
       "symbol": "sh688433",
@@ -5835,33 +5862,6 @@
       "trade_time": "2026-12-24T16:14:45+08:00",
       "high": 4.81,
       "low": 4.6
-    },
-    {
-      "symbol": "sz002005",
-      "code": "002005",
-      "name": "德豪润达",
-      "last": 2.4,
-      "change": 0.22,
-      "pct": 10.09,
-      "amplitude": 6.42,
-      "turnover_rate": 5.9,
-      "volume_ratio": 2.65,
-      "amount": 244661765.0,
-      "volume": 1034203.0,
-      "speed": 0.0,
-      "pe_ttm": -60.98,
-      "float_mv": 4204999999.9999995,
-      "total_mv": 4206000000.0,
-      "main_net_hint": -2476.51,
-      "pct_5d": 31.15,
-      "pct_10d": 32.6,
-      "pct_20d": 34.83,
-      "pct_60d": -9.77,
-      "prev_close": 2.18,
-      "open": 2.4,
-      "trade_time": "2026-12-24T16:14:27+08:00",
-      "high": 2.4,
-      "low": 2.26
     }
   ],
   "market_segments": {
@@ -7717,12 +7717,7 @@
         "open": 59.34,
         "trade_time": "2026-12-24T16:14:45+08:00",
         "high": 66.84,
-        "low": 59.34,
-        "secondary_last": 65.8,
-        "secondary_trade_time": "2026-12-24T15:35:30+08:00",
-        "source_price_diff": 0.0,
-        "hithink_last": 65.8,
-        "hithink_price_diff": 0.0
+        "low": 59.34
       },
       {
         "symbol": "sz301368",
@@ -15160,29 +15155,29 @@
       }
     ],
     "data_timestamps_ms": [
-      1798101751844,
-      1798101752555,
-      1798101753000,
-      1798101754000,
-      1798101755000,
-      1798101756000,
-      1798101757000,
-      1798101758000,
-      1798101759000,
-      1798101760000,
-      1798101761000,
-      1798101761921,
-      1798101762635,
-      1798101763319,
-      1798101764065,
-      1798101764746,
-      1798101765491,
-      1798101766185,
-      1798101766892,
-      1798101767599,
-      1798101768506,
-      1798101769390,
-      1798101770072
+      1798106746649,
+      1798106747259,
+      1798106748000,
+      1798106748000,
+      1798106749000,
+      1798106750000,
+      1798106751000,
+      1798106752000,
+      1798106752000,
+      1798106753000,
+      1798106754000,
+      1798106755744,
+      1798106756365,
+      1798106757029,
+      1798106757789,
+      1798106758534,
+      1798106759117,
+      1798106759852,
+      1798106760572,
+      1798106761241,
+      1798106762245,
+      1798106762794,
+      1798106763475
     ],
     "catalog_count": 710,
     "industry_count": 320,
@@ -16815,35 +16810,35 @@
     },
     "status": "success",
     "data_timestamps_ms": [
-      1798101740699,
-      1798101752097,
-      1798101724921
+      1798106719313,
+      1798106736633,
+      1798106718999
     ],
     "endpoint": "HiThink limit-up/down/break pools"
   },
   "sources": {
     "tencent_full_market": {
-      "fetched_at": "2026-12-24T16:42:15+08:00",
+      "fetched_at": "2026-12-24T18:05:29+08:00",
       "reported_total": 5584,
       "rows": 5584,
       "endpoint": "Tencent getBoardRankList"
     },
     "tencent_detailed_quotes": {
-      "fetched_at": "2026-12-24T16:42:27+08:00",
+      "fetched_at": "2026-12-24T18:05:42+08:00",
       "requested": 5591,
       "matches": 5591,
       "calls": 70,
       "endpoint": "Tencent qt.gtimg.cn"
     },
     "tencent_candidate_refresh": {
-      "fetched_at": "2026-12-24T16:42:28+08:00",
+      "fetched_at": "2026-12-24T18:05:43+08:00",
       "requested": 133,
       "matches": 133,
       "calls": 2,
       "endpoint": "Tencent qt.gtimg.cn candidate refresh"
     },
     "sina_independent_check": {
-      "fetched_at": "2026-12-24T16:42:30+08:00",
+      "fetched_at": "2026-12-24T18:05:45+08:00",
       "requested": 133,
       "matches": 133,
       "calls": 2,
@@ -16856,8 +16851,8 @@
       "price_diff_p95": 0.0,
       "pass": true,
       "data_timestamps_ms": [
-        1798101751000,
-        1798101751000
+        1798106743000,
+        1798106746000
       ],
       "endpoint": "HiThink A-share prices snapshot"
     },
@@ -16900,11 +16895,11 @@
   },
   "pipeline_status": {
     "run_status": "success",
-    "completed_at": "2026-12-24T16:42:51+08:00",
+    "completed_at": "2026-12-24T18:06:04+08:00",
     "repository": "19942820639deep/-",
-    "run_id": "51547923423",
+    "run_id": "51561778666",
     "run_attempt": "1",
     "event_name": "schedule",
-    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/51547923423"
+    "workflow_url": "https://github.com/19942820639deep/-/actions/runs/51561778666"
   }
 }

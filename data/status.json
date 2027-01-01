@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "run_status": "success",
-  "started_at": "2026-12-31T23:07:07+08:00",
-  "completed_at": "2026-12-31T23:07:51+08:00",
+  "started_at": "2027-01-01T16:49:26+08:00",
+  "completed_at": "2027-01-01T16:50:05+08:00",
   "snapshot_updated": true,
-  "snapshot_generated_at": "2026-12-31T23:07:51+08:00",
+  "snapshot_generated_at": "2027-01-01T16:50:04+08:00",
   "trade_date": "2026-12-31",
   "valid_for_tail_selection": false,
   "validity_profiles": {
@@ -14,9 +14,9 @@
     "core_market_data": true
   },
   "validation": {
-    "current_trade_day": true,
+    "current_trade_day": false,
     "latest_trade_time": "2026-12-31T16:15:00+08:00",
-    "freshness_seconds": 24771.1,
+    "freshness_seconds": 88504.7,
     "freshness_limit_seconds": 300,
     "freshness_pass": false,
     "critical_index_fresh_pass": false,
@@ -31,7 +31,7 @@
     "cross_source_time_diff_p95_seconds": 2401.0,
     "cross_source_time_pass": false,
     "cross_source_pass": false,
-    "midday_close_anchor_time": "2026-12-31T15:35:00+08:00",
+    "midday_close_anchor_time": "2026-12-31T16:29:00+08:00",
     "midday_execution_window_pass": false,
     "midday_secondary_time_pass": false,
     "average_stock_price_880003_direct_verified": false,
@@ -182,7 +182,7 @@
       "trade_time": "2026-12-31T16:14:54+08:00",
       "quote_fresh_live": false,
       "sina_last": 100.01,
-      "sina_trade_time": "2026-12-31T15:35:45+08:00",
+      "sina_trade_time": "2026-12-31T16:29:45+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -199,7 +199,7 @@
       "trade_time": "2026-12-31T16:14:33+08:00",
       "quote_fresh_live": false,
       "sina_last": 11.25,
-      "sina_trade_time": "2026-12-31T15:35:15+08:00",
+      "sina_trade_time": "2026-12-31T16:29:15+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -216,7 +216,7 @@
       "trade_time": "2026-12-31T16:14:30+08:00",
       "quote_fresh_live": false,
       "sina_last": 55.92,
-      "sina_trade_time": "2026-12-31T15:35:30+08:00",
+      "sina_trade_time": "2026-12-31T16:29:30+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -233,7 +233,7 @@
       "trade_time": "2026-12-31T16:14:33+08:00",
       "quote_fresh_live": false,
       "sina_last": 364.79,
-      "sina_trade_time": "2026-12-31T15:35:15+08:00",
+      "sina_trade_time": "2026-12-31T16:29:15+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -250,7 +250,7 @@
       "trade_time": "2026-12-31T16:14:45+08:00",
       "quote_fresh_live": false,
       "sina_last": 153.7,
-      "sina_trade_time": "2026-12-31T15:35:45+08:00",
+      "sina_trade_time": "2026-12-31T16:29:45+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     },
@@ -267,14 +267,14 @@
       "trade_time": "2026-12-31T16:14:15+08:00",
       "quote_fresh_live": false,
       "sina_last": 126.57,
-      "sina_trade_time": "2026-12-31T15:35:15+08:00",
+      "sina_trade_time": "2026-12-31T16:29:15+08:00",
       "cross_price_diff": 0.0,
       "cross_price_pass": true
     }
   ],
   "repository": "19942820639deep/-",
-  "run_id": "52987470565",
+  "run_id": "53115319825",
   "run_attempt": "1",
   "event_name": "schedule",
-  "workflow_url": "https://github.com/19942820639deep/-/actions/runs/52987470565"
+  "workflow_url": "https://github.com/19942820639deep/-/actions/runs/53115319825"
 }
